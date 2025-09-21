@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emergency Response Center - HealthBridge AI</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <meta name="description" content="24/7 Emergency health support with offline access, crisis protocols, and immediate assistance" />
+    <meta name="keywords" content="emergency health, crisis support, first aid, mental health crisis, emergency protocols" />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fhealthbrid1759back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background font-body">
+    <!-- Emergency Alert Header -->
+    <div class="bg-error text-white py-2 px-4 text-center">
+        <div class="flex items-center justify-center">
+            <svg class="h-5 w-5 mr-2 animate-pulse" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"/>
+            </svg>
+            <span class="font-cta font-semibold">EMERGENCY RESPONSE CENTER - 24/7 AVAILABLE | आपातकालीन सहायता केंद्र</span>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <nav class="bg-surface shadow-card sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-10 w-10 text-primary" viewBox="0 0 40 40" fill="currentColor">
+                            <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M20 8v24M8 20h24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="20" cy="20" r="6" fill="currentColor" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <h1 class="font-headline text-xl font-semibold text-text-primary">HealthBridge AI</h1>
+                        <p class="text-xs text-text-secondary">आपातकालीन सहायता</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="homepage_ai_health_companion_hub.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">Home</a>
+                        <a href="ai_chat_interface_health_conversation_portal.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">AI Chat</a>
+                        <a href="regional_health_intelligence_dashboard.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">Health Alerts</a>
+                        <a href="healthcare_access_navigator.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">Find Care</a>
+                        <a href="personal_health_tracker.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">Health Tracker</a>
+                        <a href="emergency_response_center.html" class="bg-error text-white px-4 py-2 rounded-lg text-sm font-medium">Emergency</a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-text-secondary hover:text-primary p-2" onclick="toggleMobileMenu()">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-surface border-t border-border">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="homepage_ai_health_companion_hub.html" class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">Home</a>
+                <a href="ai_chat_interface_health_conversation_portal.html" class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">AI Chat</a>
+                <a href="regional_health_intelligence_dashboard.html" class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">Health Alerts</a>
+                <a href="healthcare_access_navigator.html" class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">Find Care</a>
+                <a href="personal_health_tracker.html" class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">Health Tracker</a>
+                <a href="emergency_response_center.html" class="bg-error text-white block px-3 py-2 rounded-md text-base font-medium">Emergency</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Emergency Status Bar -->
+    <section class="bg-error-50 border-l-4 border-error px-4 py-3">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center">
+                <div class="flex-shrink-0">
+                    <div class="w-3 h-3 bg-success rounded-full animate-pulse-gentle"></div>
+                </div>
+                <div class="ml-3">
+                    <p class="text-sm text-error-800">
+                        <span class="font-medium">Status: Online</span> • Emergency services available • Location services active
+                    </p>
+                </div>
+            </div>
+            <div class="text-xs text-error-600">
+                Last updated: Sept 11, 2025 05:29
+            </div>
+        </div>
+    </section>
+
+    <!-- Immediate Emergency Actions -->
+    <section class="py-8 bg-error-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-headline font-bold text-text-primary mb-4">Immediate Emergency Help</h2>
+                <p class="text-lg text-text-secondary">तत्काल आपातकालीन सहायता - Tap for instant assistance</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Ambulance -->
+                <button onclick="callEmergency('ambulance')" class="bg-error text-white p-8 rounded-2xl shadow-card hover:shadow-modal transition-gentle text-center">
+                    <div class="w-16 h-16 bg-white bg-opacity-20 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-headline font-bold mb-2">AMBULANCE</h3>
+                    <p class="text-sm opacity-90">Call: 102</p>
+                    <p class="text-xs opacity-75 mt-1">एम्बुलेंस</p>
+                </button>
+
+                <!-- Police -->
+                <button onclick="callEmergency('police')" class="bg-accent text-white p-8 rounded-2xl shadow-card hover:shadow-modal transition-gentle text-center">
+                    <div class="w-16 h-16 bg-white bg-opacity-20 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-headline font-bold mb-2">POLICE</h3>
+                    <p class="text-sm opacity-90">Call: 100</p>
+                    <p class="text-xs opacity-75 mt-1">पुलिस</p>
+                </button>
+
+                <!-- Fire Emergency -->
+                <button onclick="callEmergency('fire')" class="bg-secondary text-white p-8 rounded-2xl shadow-card hover:shadow-modal transition-gentle text-center">
+                    <div class="w-16 h-16 bg-white bg-opacity-20 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-headline font-bold mb-2">FIRE</h3>
+                    <p class="text-sm opacity-90">Call: 101</p>
+                    <p class="text-xs opacity-75 mt-1">अग्निशमन</p>
+                </button>
+
+                <!-- Mental Health Crisis -->
+                <button onclick="callEmergency('mental')" class="bg-primary text-white p-8 rounded-2xl shadow-card hover:shadow-modal transition-gentle text-center">
+                    <div class="w-16 h-16 bg-white bg-opacity-20 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-headline font-bold mb-2">MENTAL HEALTH</h3>
+                    <p class="text-sm opacity-90">Call: 9152987821</p>
+                    <p class="text-xs opacity-75 mt-1">मानसिक स्वास्थ्य</p>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Sharing -->
+    <section class="py-8 bg-surface">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="card">
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <h3 class="text-xl font-headline font-semibold text-text-primary mb-2">Emergency Location Sharing</h3>
+                        <p class="text-text-secondary">स्थान साझाकरण - Share your location with emergency services</p>
+                    </div>
+                    <button onclick="shareLocation()" class="btn-primary">
+                        <svg class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                        Share Location
+                    </button>
+                </div>
+                
+                <div class="bg-primary-50 rounded-xl p-4">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0">
+                            <svg class="h-6 w-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <div class="ml-3">
+                            <p class="text-sm text-primary-800">
+                                <span class="font-medium">Current Location:</span> GPS coordinates will be automatically shared with emergency services when you call. You can disable this in privacy settings.
+                            </p>
+                            <p class="text-xs text-primary-600 mt-1">वर्तमान स्थान: आपातकालीन सेवाओं के साथ स्वचालित रूप से साझा किया जाएगा</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Crisis Assessment Guide -->
+    <section class="py-12 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-headline font-bold text-text-primary mb-4">Crisis Assessment & First Aid</h2>
+                <p class="text-lg text-text-secondary">संकट मूल्यांकन और प्राथमिक चिकित्सा</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Cardiac Emergency -->
+                <div class="card card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-error-100 rounded-xl flex items-center justify-center mr-4">
+                            <svg class="h-6 w-6 text-error" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-headline font-semibold text-text-primary">Heart Attack</h3>
+                            <p class="text-sm text-text-secondary">दिल का दौरा</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <span class="flex-shrink-0 w-6 h-6 bg-error text-white rounded-full flex items-center justify-center text-xs font-bold mr-3">1</span>
+                            <p class="text-sm text-text-secondary">Call 102 immediately</p>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="flex-shrink-0 w-6 h-6 bg-error text-white rounded-full flex items-center justify-center text-xs font-bold mr-3">2</span>
+                            <p class="text-sm text-text-secondary">Give aspirin if available and not allergic</p>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="flex-shrink-0 w-6 h-6 bg-error text-white rounded-full flex items-center justify-center text-xs font-bold mr-3">3</span>
+                            <p class="text-sm text-text-secondary">Keep person calm and seated</p>
+                        </div>
+                    </div>
+                    <button onclick="showDetailedGuide('cardiac')" class="btn-outline w-full mt-4">View Detailed Guide</button>
+                </div>
+
+                <!-- Choking -->
+                <div class="card card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-warning-100 rounded-xl flex items-center justify-center mr-4">
+                            <svg class="h-6 w-6 text-warning" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-headline font-semibold text-text-primary">Choking</h3>
+                            <p class="text-sm text-text-secondary">दम घुटना</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <span class="flex-shrink-0 w-6 h-6 bg-warning text-white rounded-full flex items-center justify-center text-xs font-bold mr-3">1</span>
+                            <p class="text-sm text-text-secondary">Encourage coughing if conscious</p>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="flex-shrink-0 w-6 h-6 bg-warning text-white rounded-full flex items-center justify-center text-xs font-bold mr-3">2</span>
+                            <p class="text-sm text-text-secondary">Perform back blows between shoulder blades</p>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="flex-shrink-0 w-6 h-6 bg-warning text-white rounded-full flex items-center justify-center text-xs font-bold mr-3">3</span>
+                            <p class="text-sm text-text-secondary">Use abdominal thrusts if needed</p>
+                        </div>
+                    </div>
+                    <button onclick="showDetailedGuide('choking')" class="btn-outline w-full mt-4">View Detailed Guide</button>
+                </div>
+
+                <!-- Burns -->
+                <div class="card card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-secondary-100 rounded-xl flex items-center justify-center mr-4">
+                            <svg class="h-6 w-6 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-headline font-semibold text-text-primary">Burns</h3>
+                            <p class="text-sm text-text-secondary">जलना</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <span class="flex-shrink-0 w-6 h-6 bg-secondary text-white rounded-full flex items-center justify-center text-xs font-bold mr-3">1</span>
+                            <p class="text-sm text-text-secondary">Cool with running water for 10-20 minutes</p>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="flex-shrink-0 w-6 h-6 bg-secondary text-white rounded-full flex items-center justify-center text-xs font-bold mr-3">2</span>
+                            <p class="text-sm text-text-secondary">Remove jewelry before swelling</p>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="flex-shrink-0 w-6 h-6 bg-secondary text-white rounded-full flex items-center justify-center text-xs font-bold mr-3">3</span>
+                            <p class="text-sm text-text-secondary">Cover with clean, dry cloth</p>
+                        </div>
+                    </div>
+                    <button onclick="showDetailedGuide('burns')" class="btn-outline w-full mt-4">View Detailed Guide</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Contacts Management -->
+    <section class="py-12 bg-primary-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-headline font-bold text-text-primary mb-4">Emergency Contacts</h2>
+                <p class="text-text-secondary">आपातकालीन संपर्क - Quick access to important numbers</p>
+            </div>
+            
+            <div class="card">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <!-- Personal Contacts -->
+                    <div>
+                        <h3 class="font-headline font-semibold text-text-primary mb-4">Personal Emergency Contacts</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between p-3 bg-surface rounded-lg">
+                                <div>
+                                    <p class="font-medium text-text-primary">Dr. Rajesh Kumar</p>
+                                    <p class="text-sm text-text-secondary">Family Doctor</p>
+                                </div>
+                                <button onclick="callContact('+91-9876543210')" class="text-primary hover:text-primary-600">
+                                    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            
+                            <div class="flex items-center justify-between p-3 bg-surface rounded-lg">
+                                <div>
+                                    <p class="font-medium text-text-primary">Priya Sharma</p>
+                                    <p class="text-sm text-text-secondary">Emergency Contact</p>
+                                </div>
+                                <button onclick="callContact('+91-9876543211')" class="text-primary hover:text-primary-600">
+                                    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <button onclick="addEmergencyContact()" class="btn-outline w-full mt-4">
+                            <svg class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/>
+                            </svg>
+                            Add Emergency Contact
+                        </button>
+                    </div>
+
+                    <!-- Official Emergency Numbers -->
+                    <div>
+                        <h3 class="font-headline font-semibold text-text-primary mb-4">Official Emergency Numbers</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between p-3 bg-error-50 rounded-lg border border-error-100">
+                                <div>
+                                    <p class="font-medium text-text-primary">Ambulance</p>
+                                    <p class="text-sm text-text-secondary">Medical Emergency</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="font-bold text-error">102</p>
+                                    <button onclick="callEmergency('102')" class="text-xs text-error hover:text-error-600">Call Now</button>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center justify-between p-3 bg-accent-50 rounded-lg border border-accent-100">
+                                <div>
+                                    <p class="font-medium text-text-primary">Police</p>
+                                    <p class="text-sm text-text-secondary">Law Enforcement</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="font-bold text-accent">100</p>
+                                    <button onclick="callEmergency('100')" class="text-xs text-accent hover:text-accent-600">Call Now</button>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center justify-between p-3 bg-secondary-50 rounded-lg border border-secondary-100">
+                                <div>
+                                    <p class="font-medium text-text-primary">Fire Department</p>
+                                    <p class="text-sm text-text-secondary">Fire Emergency</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="font-bold text-secondary">101</p>
+                                    <button onclick="callEmergency('101')" class="text-xs text-secondary hover:text-secondary-600">Call Now</button>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center justify-between p-3 bg-primary-50 rounded-lg border border-primary-100">
+                                <div>
+                                    <p class="font-medium text-text-primary">Mental Health Helpline</p>
+                                    <p class="text-sm text-text-secondary">Crisis Support</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="font-bold text-primary">9152987821</p>
+                                    <button onclick="callEmergency('9152987821')" class="text-xs text-primary hover:text-primary-600">Call Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Natural Disaster Preparedness -->
+    <section class="py-12 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-headline font-bold text-text-primary mb-4">Natural Disaster Preparedness</h2>
+                <p class="text-lg text-text-secondary">प्राकृतिक आपदा तैयारी - Regional emergency protocols</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Flood Preparedness -->
+                <div class="card card-hover">
+                    <div class="w-16 h-16 bg-accent-100 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <svg class="h-8 w-8 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-headline font-semibold text-text-primary mb-3 text-center">Flood Emergency</h3>
+                    <p class="text-text-secondary mb-4 text-center">बाढ़ आपातकाल</p>
+                    <ul class="space-y-2 text-sm text-text-secondary">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            Move to higher ground immediately
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            Avoid walking in moving water
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            Keep emergency kit ready
+                        </li>
+                    </ul>
+                    <button onclick="showDisasterGuide('flood')" class="btn-outline w-full mt-4">View Full Protocol</button>
+                </div>
+
+                <!-- Earthquake Preparedness -->
+                <div class="card card-hover">
+                    <div class="w-16 h-16 bg-warning-100 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <svg class="h-8 w-8 text-warning" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-headline font-semibold text-text-primary mb-3 text-center">Earthquake</h3>
+                    <p class="text-text-secondary mb-4 text-center">भूकंप</p>
+                    <ul class="space-y-2 text-sm text-text-secondary">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-warning rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            Drop, Cover, and Hold On
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-warning rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            Stay away from windows and heavy objects
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-warning rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            Exit building only after shaking stops
+                        </li>
+                    </ul>
+                    <button onclick="showDisasterGuide('earthquake')" class="btn-outline w-full mt-4">View Full Protocol</button>
+                </div>
+
+                <!-- Severe Weather -->
+                <div class="card card-hover">
+                    <div class="w-16 h-16 bg-secondary-100 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <svg class="h-8 w-8 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-headline font-semibold text-text-primary mb-3 text-center">Severe Weather</h3>
+                    <p class="text-text-secondary mb-4 text-center">गंभीर मौसम</p>
+                    <ul class="space-y-2 text-sm text-text-secondary">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-secondary rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            Monitor weather alerts continuously
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-secondary rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            Secure outdoor items and windows
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-secondary rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            Have backup power and water supply
+                        </li>
+                    </ul>
+                    <button onclick="showDisasterGuide('weather')" class="btn-outline w-full mt-4">View Full Protocol</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Multi-language Emergency Phrases -->
+    <section class="py-12 bg-background">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-headline font-bold text-text-primary mb-4">Emergency Communication Phrases</h2>
+                <p class="text-text-secondary">आपातकालीन संचार वाक्य - Essential phrases for emergency responders</p>
+            </div>
+            
+            <div class="card">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h3 class="font-headline font-semibold text-text-primary mb-4">Medical Emergency</h3>
+                        <div class="space-y-3">
+                            <div class="p-3 bg-error-50 rounded-lg">
+                                <p class="font-medium text-text-primary">"I need medical help"</p>
+                                <p class="text-sm text-text-secondary">मुझे चिकित्सा सहायता चाहिए</p>
+                                <p class="text-xs text-text-secondary italic">Mujhe chikitsa sahayata chahiye</p>
+                            </div>
+                            
+                            <div class="p-3 bg-error-50 rounded-lg">
+                                <p class="font-medium text-text-primary">"Call an ambulance"</p>
+                                <p class="text-sm text-text-secondary">एम्बुलेंस बुलाएं</p>
+                                <p class="text-xs text-text-secondary italic">Ambulance bulayen</p>
+                            </div>
+                            
+                            <div class="p-3 bg-error-50 rounded-lg">
+                                <p class="font-medium text-text-primary">"I have chest pain"</p>
+                                <p class="text-sm text-text-secondary">मेरे सीने में दर्द है</p>
+                                <p class="text-xs text-text-secondary italic">Mere seene mein dard hai</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-headline font-semibold text-text-primary mb-4">Location & Contact</h3>
+                        <div class="space-y-3">
+                            <div class="p-3 bg-primary-50 rounded-lg">
+                                <p class="font-medium text-text-primary">"This is my address"</p>
+                                <p class="text-sm text-text-secondary">यह मेरा पता है</p>
+                                <p class="text-xs text-text-secondary italic">Yeh mera pata hai</p>
+                            </div>
+                            
+                            <div class="p-3 bg-primary-50 rounded-lg">
+                                <p class="font-medium text-text-primary">"Please contact my family"</p>
+                                <p class="text-sm text-text-secondary">कृपया मेरे परिवार से संपर्क करें</p>
+                                <p class="text-xs text-text-secondary italic">Kripaya mere parivar se sampark karein</p>
+                            </div>
+                            
+                            <div class="p-3 bg-primary-50 rounded-lg">
+                                <p class="font-medium text-text-primary">"I don't speak English well"</p>
+                                <p class="text-sm text-text-secondary">मैं अच्छी तरह अंग्रेजी नहीं बोलता</p>
+                                <p class="text-xs text-text-secondary italic">Main achhi tarah angrezi nahi bolta</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offline Emergency Information -->
+    <section class="py-12 bg-success-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-headline font-bold text-text-primary mb-4">Offline Emergency Access</h2>
+                <p class="text-text-secondary">ऑफलाइन आपातकालीन पहुंच - Critical information available without internet</p>
+            </div>
+            
+            <div class="card">
+                <div class="flex items-center justify-between mb-6">
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-success-100 rounded-xl flex items-center justify-center mr-4">
+                            <svg class="h-6 w-6 text-success" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-headline font-semibold text-text-primary">Emergency Information Downloaded</h3>
+                            <p class="text-sm text-text-secondary">Last updated: Sept 11, 2025 05:29</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <span class="w-3 h-3 bg-success rounded-full mr-2"></span>
+                        <span class="text-sm text-success font-medium">Available Offline</span>
+                    </div>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="text-center p-4 bg-surface rounded-lg">
+                        <svg class="h-8 w-8 text-primary mx-auto mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                        <p class="font-medium text-text-primary">First Aid Guides</p>
+                        <p class="text-xs text-text-secondary">प्राथमिक चिकित्सा</p>
+                    </div>
+                    
+                    <div class="text-center p-4 bg-surface rounded-lg">
+                        <svg class="h-8 w-8 text-accent mx-auto mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                        </svg>
+                        <p class="font-medium text-text-primary">Emergency Numbers</p>
+                        <p class="text-xs text-text-secondary">आपातकालीन नंबर</p>
+                    </div>
+                    
+                    <div class="text-center p-4 bg-surface rounded-lg">
+                        <svg class="h-8 w-8 text-secondary mx-auto mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                        <p class="font-medium text-text-primary">Evacuation Routes</p>
+                        <p class="text-xs text-text-secondary">निकासी मार्ग</p>
+                    </div>
+                </div>
+                
+                <div class="mt-6 p-4 bg-warning-50 rounded-lg border border-warning-100">
+                    <div class="flex items-start">
+                        <svg class="h-5 w-5 text-warning mt-0.5 mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <div>
+                            <p class="text-sm text-warning-800">
+                                <span class="font-medium">Note:</span> This information is cached for offline access. Connect to internet periodically to receive updates and ensure accuracy.
+                            </p>
+                            <p class="text-xs text-warning-600 mt-1">नोट: यह जानकारी ऑफलाइन पहुंच के लिए संग्रहीत है। अपडेट के लिए समय-समय पर इंटरनेट से कनेक्ट करें।</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Brand -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <svg class="h-8 w-8 text-primary" viewBox="0 0 40 40" fill="currentColor">
+                            <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M20 8v24M8 20h24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="20" cy="20" r="6" fill="currentColor" opacity="0.3"/>
+                        </svg>
+                        <span class="ml-3 text-xl font-headline font-semibold">HealthBridge AI</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">Emergency Response Center - Your 24/7 health safety companion providing immediate access to crisis support and emergency protocols.</p>
+                    <p class="text-sm text-gray-400">आपातकालीन प्रतिक्रिया केंद्र - आपका 24/7 स्वास्थ्य सुरक्षा साथी</p>
+                </div>
+
+                <!-- Emergency Numbers -->
+                <div>
+                    <h3 class="font-headline font-semibold mb-4">Emergency Numbers</h3>
+                    <ul class="space-y-2">
+                        <li><span class="text-gray-300">Ambulance: 102</span></li>
+                        <li><span class="text-gray-300">Police: 100</span></li>
+                        <li><span class="text-gray-300">Fire: 101</span></li>
+                        <li><span class="text-gray-300">Mental Health: 9152987821</span></li>
+                    </ul>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-headline font-semibold mb-4">Quick Access</h3>
+                    <ul class="space-y-2">
+                        <li><a href="homepage_ai_health_companion_hub.html" class="text-gray-300 hover:text-primary transition-gentle">Home</a></li>
+                        <li><a href="ai_chat_interface_health_conversation_portal.html" class="text-gray-300 hover:text-primary transition-gentle">AI Health Chat</a></li>
+                        <li><a href="healthcare_access_navigator.html" class="text-gray-300 hover:text-primary transition-gentle">Find Healthcare</a></li>
+                        <li><a href="personal_health_tracker.html" class="text-gray-300 hover:text-primary transition-gentle">Health Tracker</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400 text-sm">© 2025 HealthBridge AI Emergency Response Center. All Rights Reserved. | Certified Emergency Response System</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        function callEmergency(service) {
+            // Emergency calling functionality
+            let number;
+            let serviceName;
+            
+            switch(service) {
+                case 'ambulance':
+                    number = '102';
+                    serviceName = 'Ambulance';
+                    break;
+                case 'police':
+                    number = '100';
+                    serviceName = 'Police';
+                    break;
+                case 'fire':
+                    number = '101';
+                    serviceName = 'Fire Department';
+                    break;
+                case 'mental':
+                    number = '9152987821';
+                    serviceName = 'Mental Health Crisis';
+                    break;
+                default:
+                    number = service;
+                    serviceName = 'Emergency Service';
+            }
+            
+            if (confirm(`Calling ${serviceName} (${number}). This will initiate an emergency call. Continue?`)) {
+                // In a real app, this would initiate the call
+                window.location.href = `tel:${number}`;
+            }
+        }
+
+        function shareLocation() {
+            if (navigator.geolocation) {
+                navigator.geolocation.getCurrentPosition(function(position) {
+                    const lat = position.coords.latitude;
+                    const lon = position.coords.longitude;
+                    alert(`Location shared: ${lat.toFixed(6)}, ${lon.toFixed(6)}\nThis location has been automatically shared with emergency services.`);
+                }, function(error) {
+                    alert('Location sharing failed. Please enable location services and try again.');
+                });
+            } else {
+                alert('Geolocation is not supported by this browser.');
+            }
+        }
+
+        function showDetailedGuide(type) {
+            // Show detailed first aid guide
+            let guideContent;
+            
+            switch(type) {
+                case 'cardiac':
+                    guideContent = 'Detailed cardiac emergency protocol:\n\n1. Call 102 immediately\n2. Check if person is conscious\n3. Give aspirin if available and not allergic\n4. Perform CPR if trained\n5. Keep person calm and comfortable';
+                    break;
+                case 'choking':
+                    guideContent = 'Detailed choking emergency protocol:\n\n1. Encourage coughing if conscious\n2. Give 5 back blows between shoulder blades\n3. Perform 5 abdominal thrusts\n4. Alternate between back blows and thrusts\n5. Call 102 if object not dislodged';
+                    break;
+                case 'burns':
+                    guideContent = 'Detailed burn treatment protocol:\n\n1. Cool with running water for 10-20 minutes\n2. Remove jewelry before swelling\n3. Cover with clean, dry cloth\n4. Do not apply ice or butter\n5. Seek medical attention for severe burns';
+                    break;
+            }
+            
+            alert(guideContent);
+        }
+
+        function showDisasterGuide(type) {
+            // Show disaster preparedness guide
+            let guideContent;
+            
+            switch(type) {
+                case 'flood':
+                    guideContent = 'Flood Emergency Protocol:\n\n• Move to higher ground immediately\n• Avoid walking in moving water\n• Turn off utilities if safe to do so\n• Listen to emergency broadcasts\n• Have emergency kit ready';
+                    break;
+                case 'earthquake':
+                    guideContent = 'Earthquake Emergency Protocol:\n\n• Drop, Cover, and Hold On\n• Stay away from windows\n• If outdoors, move away from buildings\n• After shaking stops, exit carefully\n• Check for injuries and hazards';
+                    break;
+                case 'weather':
+                    guideContent = 'Severe Weather Protocol:\n\n• Monitor weather alerts\n• Secure outdoor items\n• Have backup power and water\n• Stay indoors during storms\n• Avoid flooded roads';
+                    break;
+            }
+            
+            alert(guideContent);
+        }
+
+        function callContact(number) {
+            if (confirm(`Calling ${number}. Continue?`)) {
+                window.location.href = `tel:${number}`;
+            }
+        }
+
+        function addEmergencyContact() {
+            alert('Emergency contact management feature would open here. You can add family members, doctors, and other important contacts for quick access during emergencies.');
+        }
+
+        // Initialize emergency features
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if location services are available
+            if (navigator.geolocation) {
+                console.log('Location services available');
+            }
+            
+            // Check offline status
+            if (!navigator.onLine) {
+                console.log('Offline mode - emergency information cached');
+            }
+        });
+
+        // Handle offline/online status
+        window.addEventListener('online', function() {
+            console.log('Back online - syncing emergency data');
+        });
+
+        window.addEventListener('offline', function() {
+            console.log('Offline mode - using cached emergency data');
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

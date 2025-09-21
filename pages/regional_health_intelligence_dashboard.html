@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Regional Health Intelligence Dashboard - HealthBridge AI</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <meta name="description" content="Real-time regional health monitoring and disease surveillance dashboard" />
+    <meta name="keywords" content="health dashboard, disease surveillance, vaccination schedules, community health" />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fhealthbrid1759back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background font-body">
+    <!-- Navigation Header -->
+    <nav class="bg-surface shadow-card sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-10 w-10 text-primary" viewBox="0 0 40 40" fill="currentColor">
+                            <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M20 8v24M8 20h24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="20" cy="20" r="6" fill="currentColor" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <h1 class="font-headline text-xl font-semibold text-text-primary">HealthBridge AI</h1>
+                        <p class="text-xs text-text-secondary">स्वास्थ्य सेतु</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="homepage_ai_health_companion_hub.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">Home</a>
+                        <a href="ai_chat_interface_health_conversation_portal.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">AI Chat</a>
+                        <a href="regional_health_intelligence_dashboard.html" class="text-primary font-medium px-3 py-2 rounded-md text-sm">Health Alerts</a>
+                        <a href="healthcare_access_navigator.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">Find Care</a>
+                        <a href="personal_health_tracker.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">Health Tracker</a>
+                        <a href="emergency_response_center.html" class="bg-error text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-error-600 transition-gentle">Emergency</a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-text-secondary hover:text-primary p-2" onclick="toggleMobileMenu()">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-surface border-t border-border">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="homepage_ai_health_companion_hub.html" class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">Home</a>
+                <a href="ai_chat_interface_health_conversation_portal.html" class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">AI Chat</a>
+                <a href="regional_health_intelligence_dashboard.html" class="text-primary font-medium block px-3 py-2 rounded-md text-base">Health Alerts</a>
+                <a href="healthcare_access_navigator.html" class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">Find Care</a>
+                <a href="personal_health_tracker.html" class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">Health Tracker</a>
+                <a href="emergency_response_center.html" class="bg-error text-white block px-3 py-2 rounded-md text-base font-medium">Emergency</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Critical Health Alert Banner -->
+    <div class="bg-error-50 border-l-4 border-error px-4 py-3">
+        <div class="flex items-center">
+            <div class="flex-shrink-0">
+                <svg class="h-5 w-5 text-error" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                </svg>
+            </div>
+            <div class="ml-3">
+                <p class="text-sm text-error-800">
+                    <span class="font-medium">Urgent Alert:</span> Dengue cases increasing in your region. Take preventive measures immediately. | <span class="text-xs">तत्काल चेतावनी: आपके क्षेत्र में डेंगू के मामले बढ़ रहे हैं।</span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Header -->
+    <section class="bg-gradient-healing py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-3xl md:text-4xl font-headline font-bold text-text-primary mb-4">
+                    Regional Health Intelligence
+                    <span class="text-gradient-primary block">Dashboard</span>
+                </h1>
+                <p class="text-lg text-text-secondary mb-2">Real-time health monitoring for your community</p>
+                <p class="text-base text-text-secondary font-accent italic">आपके समुदाय के लिए वास्तविक समय स्वास्थ्य निगरानी</p>
+                
+                <!-- Location Selector -->
+                <div class="mt-6 max-w-md mx-auto">
+                    <div class="flex items-center bg-surface rounded-xl shadow-card p-2">
+                        <svg class="h-5 w-5 text-primary ml-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                        <select class="flex-1 px-3 py-2 text-text-primary focus:outline-none bg-transparent">
+                            <option value="mumbai">Mumbai, Maharashtra</option>
+                            <option value="delhi">Delhi, NCR</option>
+                            <option value="bangalore">Bangalore, Karnataka</option>
+                            <option value="chennai">Chennai, Tamil Nadu</option>
+                            <option value="kolkata">Kolkata, West Bengal</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Health Status Overview -->
+    <section class="py-8 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-8">
+                <h2 class="text-2xl font-headline font-semibold text-text-primary mb-2">Current Health Status</h2>
+                <p class="text-text-secondary">वर्तमान स्वास्थ्य स्थिति - Last updated: September 11, 2025, 5:29 AM</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Overall Status -->
+                <div class="card text-center border-2 border-warning-100">
+                    <div class="w-16 h-16 bg-warning-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="h-8 w-8 text-warning" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-headline font-semibold text-text-primary mb-2">WATCH</h3>
+                    <p class="text-warning font-medium mb-2">Regional Health Status</p>
+                    <p class="text-sm text-text-secondary">Increased surveillance due to seasonal disease patterns</p>
+                    <p class="text-xs text-text-secondary mt-2 font-accent italic">मौसमी बीमारी के कारण निगरानी बढ़ाई गई</p>
+                </div>
+
+                <!-- Disease Surveillance -->
+                <div class="card text-center">
+                    <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-headline font-semibold text-text-primary mb-2">Active Monitoring</h3>
+                    <p class="text-primary font-medium mb-2">Disease Surveillance</p>
+                    <p class="text-sm text-text-secondary">7 conditions under active surveillance</p>
+                    <p class="text-xs text-text-secondary mt-2 font-accent italic">7 स्थितियों की सक्रिय निगरानी</p>
+                </div>
+
+                <!-- Healthcare Capacity -->
+                <div class="card text-center">
+                    <div class="w-16 h-16 bg-success-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="h-8 w-8 text-success" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-headline font-semibold text-text-primary mb-2">78% Available</h3>
+                    <p class="text-success font-medium mb-2">Healthcare Capacity</p>
+                    <p class="text-sm text-text-secondary">Good availability across facilities</p>
+                    <p class="text-xs text-text-secondary mt-2 font-accent italic">सुविधाओं में अच्छी उपलब्धता</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Disease Surveillance Charts -->
+    <section class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-8">
+                <h2 class="text-2xl font-headline font-semibold text-text-primary mb-2">Disease Surveillance Trends</h2>
+                <p class="text-text-secondary">रोग निगरानी रुझान - Track disease patterns in your region</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Dengue Trend Chart -->
+                <div class="card">
+                    <div class="flex items-center justify-between mb-6">
+                        <h3 class="text-lg font-headline font-semibold text-text-primary">Dengue Cases Trend</h3>
+                        <span class="bg-error-100 text-error px-3 py-1 rounded-full text-sm font-medium">High Alert</span>
+                    </div>
+                    
+                    <!-- Chart Placeholder -->
+                    <div class="h-64 bg-gradient-to-br from-error-50 to-warning-50 rounded-lg p-4 mb-4" role="img" aria-label="Dengue cases trend chart showing increasing pattern">
+                        <svg class="w-full h-full" viewBox="0 0 400 200">
+                            <!-- Chart Background -->
+                            <rect width="400" height="200" fill="transparent"/>
+                            
+                            <!-- Grid Lines -->
+                            <g stroke="#E0E0E0" stroke-width="1" opacity="0.5">
+                                <line x1="50" y1="20" x2="50" y2="180"/>
+                                <line x1="50" y1="180" x2="380" y2="180"/>
+                                <line x1="50" y1="140" x2="380" y2="140"/>
+                                <line x1="50" y1="100" x2="380" y2="100"/>
+                                <line x1="50" y1="60" x2="380" y2="60"/>
+                            </g>
+                            
+                            <!-- Trend Line -->
+                            <polyline fill="none" stroke="#D32F2F" stroke-width="3" points="50,160 100,150 150,140 200,120 250,100 300,80 350,60"/>
+                            
+                            <!-- Data Points -->
+                            <g fill="#D32F2F">
+                                <circle cx="50" cy="160" r="4"/>
+                                <circle cx="100" cy="150" r="4"/>
+                                <circle cx="150" cy="140" r="4"/>
+                                <circle cx="200" cy="120" r="4"/>
+                                <circle cx="250" cy="100" r="4"/>
+                                <circle cx="300" cy="80" r="4"/>
+                                <circle cx="350" cy="60" r="4"/>
+                            </g>
+                            
+                            <!-- Labels -->
+                            <g fill="#616161" font-size="12" text-anchor="middle">
+                                <text x="50" y="195">Jul</text>
+                                <text x="100" y="195">Aug</text>
+                                <text x="150" y="195">Sep</text>
+                                <text x="200" y="195">Oct</text>
+                                <text x="250" y="195">Nov</text>
+                                <text x="300" y="195">Dec</text>
+                                <text x="350" y="195">Jan</text>
+                            </g>
+                            
+                            <!-- Y-axis Labels -->
+                            <g fill="#616161" font-size="10" text-anchor="end">
+                                <text x="45" y="185">0</text>
+                                <text x="45" y="145">50</text>
+                                <text x="45" y="105">100</text>
+                                <text x="45" y="65">150</text>
+                                <text x="45" y="25">200</text>
+                            </g>
+                        </svg>
+                    </div>
+                    
+                    <div class="flex items-center justify-between text-sm">
+                        <span class="text-text-secondary">Cases per 100,000 population</span>
+                        <span class="text-error font-medium">↑ 45% increase this month</span>
+                    </div>
+                </div>
+
+                <!-- Flu Vaccination Coverage -->
+                <div class="card">
+                    <div class="flex items-center justify-between mb-6">
+                        <h3 class="text-lg font-headline font-semibold text-text-primary">Flu Vaccination Coverage</h3>
+                        <span class="bg-primary-100 text-primary px-3 py-1 rounded-full text-sm font-medium">On Track</span>
+                    </div>
+                    
+                    <!-- Progress Chart -->
+                    <div class="h-64 bg-gradient-to-br from-primary-50 to-accent-50 rounded-lg p-4 mb-4" role="img" aria-label="Flu vaccination coverage progress chart">
+                        <svg class="w-full h-full" viewBox="0 0 400 200">
+                            <!-- Progress Bars -->
+                            <g>
+                                <!-- Background bars -->
+                                <rect x="50" y="40" width="300" height="20" fill="#E0E0E0" rx="10"/>
+                                <rect x="50" y="80" width="300" height="20" fill="#E0E0E0" rx="10"/>
+                                <rect x="50" y="120" width="300" height="20" fill="#E0E0E0" rx="10"/>
+                                <rect x="50" y="160" width="300" height="20" fill="#E0E0E0" rx="10"/>
+                                
+                                <!-- Progress bars -->
+                                <rect x="50" y="40" width="240" height="20" fill="#2D7D32" rx="10"/>
+                                <rect x="50" y="80" width="180" height="20" fill="#43A047" rx="10"/>
+                                <rect x="50" y="120" width="150" height="20" fill="#66BB6A" rx="10"/>
+                                <rect x="50" y="160" width="90" height="20" fill="#81C784" rx="10"/>
+                            </g>
+                            
+                            <!-- Labels -->
+                            <g fill="#212121" font-size="12">
+                                <text x="360" y="55">Adults 65+ (80%)</text>
+                                <text x="360" y="95">Healthcare Workers (60%)</text>
+                                <text x="360" y="135">Children 6m-5y (50%)</text>
+                                <text x="360" y="175">General Population (30%)</text>
+                            </g>
+                            
+                            <!-- Target line -->
+                            <line x1="290" y1="30" x2="290" y2="180" stroke="#F57C00" stroke-width="2" stroke-dasharray="5,5"/>
+                            <text x="295" y="25" fill="#F57C00" font-size="10">Target: 70%</text>
+                        </svg>
+                    </div>
+                    
+                    <div class="flex items-center justify-between text-sm">
+                        <span class="text-text-secondary">Overall coverage: 55%</span>
+                        <span class="text-primary font-medium">↑ 15% from last month</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vaccination Schedules -->
+    <section class="py-16 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-8">
+                <h2 class="text-2xl font-headline font-semibold text-text-primary mb-2">Personalized Vaccination Schedule</h2>
+                <p class="text-text-secondary">व्यक्तिगत टीकाकरण अनुसूची - Based on your age, location, and health history</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Upcoming Vaccination -->
+                <div class="card border-2 border-primary-100">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center mr-4">
+                            <svg class="h-6 w-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-headline font-semibold text-text-primary">Due Soon</h3>
+                            <p class="text-sm text-text-secondary">Next 7 days</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="bg-primary-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-text-primary">Seasonal Flu Vaccine</h4>
+                            <p class="text-sm text-text-secondary">Due: September 15, 2025</p>
+                            <p class="text-xs text-text-secondary mt-1">मौसमी फ्लू का टीका</p>
+                        </div>
+                    </div>
+                    <button class="btn-primary w-full mt-4">Schedule Appointment</button>
+                </div>
+
+                <!-- Recommended Vaccinations -->
+                <div class="card">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-accent-100 rounded-full flex items-center justify-center mr-4">
+                            <svg class="h-6 w-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-headline font-semibold text-text-primary">Recommended</h3>
+                            <p class="text-sm text-text-secondary">Based on your profile</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="bg-accent-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-text-primary">Hepatitis B Booster</h4>
+                            <p class="text-sm text-text-secondary">Recommended: October 2025</p>
+                            <p class="text-xs text-text-secondary mt-1">हेपेटाइटिस बी बूस्टर</p>
+                        </div>
+                        <div class="bg-accent-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-text-primary">Tetanus Update</h4>
+                            <p class="text-sm text-text-secondary">Due: December 2025</p>
+                            <p class="text-xs text-text-secondary mt-1">टिटनेस अपडेट</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Completed Vaccinations -->
+                <div class="card">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-success-100 rounded-full flex items-center justify-center mr-4">
+                            <svg class="h-6 w-6 text-success" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-headline font-semibold text-text-primary">Completed</h3>
+                            <p class="text-sm text-text-secondary">Recent vaccinations</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="bg-success-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-text-primary">COVID-19 Booster</h4>
+                            <p class="text-sm text-text-secondary">Completed: August 20, 2025</p>
+                            <p class="text-xs text-text-secondary mt-1">कोविड-19 बूस्टर</p>
+                        </div>
+                        <div class="bg-success-50 p-3 rounded-lg">
+                            <h4 class="font-medium text-text-primary">Typhoid Vaccine</h4>
+                            <p class="text-sm text-text-secondary">Completed: July 10, 2025</p>
+                            <p class="text-xs text-text-secondary mt-1">टाइफाइड का टीका</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seasonal Health Campaigns -->
+    <section class="py-16 bg-primary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-8">
+                <h2 class="text-2xl font-headline font-semibold text-text-primary mb-2">Active Health Campaigns</h2>
+                <p class="text-text-secondary">सक्रिय स्वास्थ्य अभियान - Seasonal prevention strategies for your region</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Monsoon Health Campaign -->
+                <div class="card">
+                    <div class="flex items-start mb-4">
+                        <img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Monsoon health prevention campaign" class="w-16 h-16 rounded-lg object-cover mr-4" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1000084/pexels-photo-1000084.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="flex-1">
+                            <h3 class="font-headline font-semibold text-text-primary mb-2">Monsoon Health Protection</h3>
+                            <span class="bg-warning-100 text-warning px-2 py-1 rounded-full text-xs font-medium">Active Campaign</span>
+                        </div>
+                    </div>
+                    
+                    <p class="text-text-secondary mb-4">Protect yourself and your family from monsoon-related diseases. Follow these essential prevention guidelines.</p>
+                    <p class="text-sm text-text-secondary mb-4 font-accent italic">मानसून संबंधी बीमारियों से अपनी और अपने परिवार की सुरक्षा करें।</p>
+                    
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center text-sm">
+                            <svg class="h-4 w-4 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Drink only boiled or purified water</span>
+                        </div>
+                        <div class="flex items-center text-sm">
+                            <svg class="h-4 w-4 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Avoid street food and raw vegetables</span>
+                        </div>
+                        <div class="flex items-center text-sm">
+                            <svg class="h-4 w-4 text-primary mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            <span>Use mosquito repellents and nets</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-outline w-full">Learn More</button>
+                </div>
+
+                <!-- Dengue Prevention Campaign -->
+                <div class="card border-2 border-error-100">
+                    <div class="flex items-start mb-4">
+                        <img src="https://images.pexels.com/photos/3985163/pexels-photo-3985163.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Dengue prevention awareness campaign" class="w-16 h-16 rounded-lg object-cover mr-4" loading="lazy" onerror="this.src='https://images.pixabay.com/photo-2017-08-07-17-15-12-672.jpg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="flex-1">
+                            <h3 class="font-headline font-semibold text-text-primary mb-2">Dengue Prevention Drive</h3>
+                            <span class="bg-error-100 text-error px-2 py-1 rounded-full text-xs font-medium">High Priority</span>
+                        </div>
+                    </div>
+                    
+                    <p class="text-text-secondary mb-4">Critical prevention measures to combat rising dengue cases in your area. Take immediate action to protect your community.</p>
+                    <p class="text-sm text-text-secondary mb-4 font-accent italic">डेंगू के बढ़ते मामलों से निपटने के लिए महत्वपूर्ण रोकथाम उपाय।</p>
+                    
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center text-sm">
+                            <svg class="h-4 w-4 text-error mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"/>
+                            </svg>
+                            <span>Remove all standing water sources</span>
+                        </div>
+                        <div class="flex items-center text-sm">
+                            <svg class="h-4 w-4 text-error mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"/>
+                            </svg>
+                            <span>Clean water storage containers weekly</span>
+                        </div>
+                        <div class="flex items-center text-sm">
+                            <svg class="h-4 w-4 text-error mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"/>
+                            </svg>
+                            <span>Seek immediate care for fever</span>
+                        </div>
+                    </div>
+                    
+                    <button class="bg-error text-white px-6 py-3 rounded-lg font-cta transition-all duration-300 ease-out hover:bg-error-600 focus:ring-2 focus:ring-error-200 focus:outline-none w-full">Take Action Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Health Statistics -->
+    <section class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-8">
+                <h2 class="text-2xl font-headline font-semibold text-text-primary mb-2">Community Health Achievements</h2>
+                <p class="text-text-secondary">समुदायिक स्वास्थ्य उपलब्धियां - Celebrating our collective health progress</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Vaccination Achievement -->
+                <div class="card text-center">
+                    <div class="w-16 h-16 bg-success-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="h-8 w-8 text-success" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-headline font-bold text-text-primary mb-1">85%</h3>
+                    <p class="text-success font-medium mb-2">Vaccination Rate</p>
+                    <p class="text-sm text-text-secondary">↑ 12% from last quarter</p>
+                    <p class="text-xs text-text-secondary mt-1 font-accent italic">टीकाकरण दर में वृद्धि</p>
+                </div>
+
+                <!-- Health Awareness -->
+                <div class="card text-center">
+                    <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-headline font-bold text-text-primary mb-1">92%</h3>
+                    <p class="text-primary font-medium mb-2">Health Literacy</p>
+                    <p class="text-sm text-text-secondary">↑ 8% improvement</p>
+                    <p class="text-xs text-text-secondary mt-1 font-accent italic">स्वास्थ्य साक्षरता में सुधार</p>
+                </div>
+
+                <!-- Disease Prevention -->
+                <div class="card text-center">
+                    <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="h-8 w-8 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-headline font-bold text-text-primary mb-1">78%</h3>
+                    <p class="text-accent font-medium mb-2">Prevention Rate</p>
+                    <p class="text-sm text-text-secondary">↑ 15% increase</p>
+                    <p class="text-xs text-text-secondary mt-1 font-accent italic">रोकथाम दर में वृद्धि</p>
+                </div>
+
+                <!-- Community Engagement -->
+                <div class="card text-center">
+                    <div class="w-16 h-16 bg-secondary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="h-8 w-8 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-headline font-bold text-text-primary mb-1">94%</h3>
+                    <p class="text-secondary font-medium mb-2">Engagement</p>
+                    <p class="text-sm text-text-secondary">↑ 20% participation</p>
+                    <p class="text-xs text-text-secondary mt-1 font-accent italic">सामुदायिक भागीदारी</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Healthcare Facility Status -->
+    <section class="py-16 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-8">
+                <h2 class="text-2xl font-headline font-semibold text-text-primary mb-2">Healthcare Facility Status</h2>
+                <p class="text-text-secondary">स्वास्थ्य सुविधा स्थिति - Real-time availability and capacity information</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Government Hospital -->
+                <div class="card">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-headline font-semibold text-text-primary">Government Hospitals</h3>
+                        <span class="bg-success-100 text-success px-2 py-1 rounded-full text-xs font-medium">Available</span>
+                    </div>
+                    
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-text-secondary">General Beds</span>
+                            <span class="text-sm font-medium text-text-primary">78% Available</span>
+                        </div>
+                        <div class="w-full bg-border-light rounded-full h-2">
+                            <div class="bg-success h-2 rounded-full" style="width: 78%"></div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-text-secondary">ICU Beds</span>
+                            <span class="text-sm font-medium text-text-primary">45% Available</span>
+                        </div>
+                        <div class="w-full bg-border-light rounded-full h-2">
+                            <div class="bg-warning h-2 rounded-full" style="width: 45%"></div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-text-secondary">Average Wait</span>
+                            <span class="text-sm font-medium text-text-primary">25 minutes</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Private Clinics -->
+                <div class="card">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-headline font-semibold text-text-primary">Private Clinics</h3>
+                        <span class="bg-primary-100 text-primary px-2 py-1 rounded-full text-xs font-medium">Good</span>
+                    </div>
+                    
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-text-secondary">Appointments</span>
+                            <span class="text-sm font-medium text-text-primary">85% Available</span>
+                        </div>
+                        <div class="w-full bg-border-light rounded-full h-2">
+                            <div class="bg-primary h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-text-secondary">Specialists</span>
+                            <span class="text-sm font-medium text-text-primary">92% Available</span>
+                        </div>
+                        <div class="w-full bg-border-light rounded-full h-2">
+                            <div class="bg-primary h-2 rounded-full" style="width: 92%"></div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-text-secondary">Average Wait</span>
+                            <span class="text-sm font-medium text-text-primary">15 minutes</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Emergency Services -->
+                <div class="card border-2 border-error-100">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-headline font-semibold text-text-primary">Emergency Services</h3>
+                        <span class="bg-success-100 text-success px-2 py-1 rounded-full text-xs font-medium">Ready</span>
+                    </div>
+                    
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-text-secondary">Ambulances</span>
+                            <span class="text-sm font-medium text-text-primary">12 Available</span>
+                        </div>
+                        <div class="w-full bg-border-light rounded-full h-2">
+                            <div class="bg-success h-2 rounded-full" style="width: 80%"></div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-text-secondary">Response Time</span>
+                            <span class="text-sm font-medium text-text-primary">8 minutes avg</span>
+                        </div>
+                        <div class="w-full bg-border-light rounded-full h-2">
+                            <div class="bg-success h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                        
+                        <div class="text-center mt-4">
+                            <a href="emergency_response_center.html" class="bg-error text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-error-600 transition-gentle">Emergency: 102</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Government Health Updates -->
+    <section class="py-16 bg-primary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-8">
+                <h2 class="text-2xl font-headline font-semibold text-text-primary mb-2">Official Health Updates</h2>
+                <p class="text-text-secondary">सरकारी स्वास्थ्य अपडेट - Latest from Ministry of Health & Family Welfare</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Policy Update -->
+                <div class="card">
+                    <div class="flex items-start mb-4">
+                        <div class="w-12 h-12 bg-accent-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                            <svg class="h-6 w-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-headline font-semibold text-text-primary mb-2">New Health Policy Guidelines</h3>
+                            <p class="text-sm text-text-secondary mb-2">September 10, 2025</p>
+                        </div>
+                    </div>
+                    
+                    <p class="text-text-secondary mb-4">Updated guidelines for community health screening and preventive care protocols have been released. All healthcare facilities are implementing new standards.</p>
+                    <p class="text-sm text-text-secondary mb-4 font-accent italic">सामुदायिक स्वास्थ्य जांच और निवारक देखभाल प्रोटोकॉल के लिए अद्यतन दिशानिर्देश जारी किए गए हैं।</p>
+                    
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs text-text-secondary">Ministry of Health & Family Welfare</span>
+                        <button class="text-accent text-sm font-medium hover:text-accent-600 transition-gentle">Read Full Update →</button>
+                    </div>
+                </div>
+
+                <!-- Health Alert -->
+                <div class="card border-2 border-warning-100">
+                    <div class="flex items-start mb-4">
+                        <div class="w-12 h-12 bg-warning-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                            <svg class="h-6 w-6 text-warning" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-headline font-semibold text-text-primary mb-2">Public Health Advisory</h3>
+                            <p class="text-sm text-text-secondary mb-2">September 11, 2025</p>
+                        </div>
+                    </div>
+                    
+                    <p class="text-text-secondary mb-4">Increased surveillance for vector-borne diseases during monsoon season. Citizens advised to follow prevention protocols and report symptoms immediately.</p>
+                    <p class="text-sm text-text-secondary mb-4 font-accent italic">मानसून के मौसम में वेक्टर जनित बीमारियों के लिए बढ़ी हुई निगरानी। नागरिकों को रोकथाम प्रोटोकॉल का पालन करने की सलाह दी गई है।</p>
+                    
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs text-text-secondary">National Centre for Disease Control</span>
+                        <button class="text-warning text-sm font-medium hover:text-warning-600 transition-gentle">View Advisory →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fixed Emergency Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <a href="emergency_response_center.html" class="bg-error text-white p-4 rounded-full shadow-modal hover:bg-error-600 transition-gentle flex items-center justify-center">
+            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"/>
+            </svg>
+            <span class="sr-only">Emergency Help</span>
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Brand -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <svg class="h-8 w-8 text-primary" viewBox="0 0 40 40" fill="currentColor">
+                            <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M20 8v24M8 20h24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="20" cy="20" r="6" fill="currentColor" opacity="0.3"/>
+                        </svg>
+                        <span class="ml-3 text-xl font-headline font-semibold">HealthBridge AI</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">Making quality healthcare guidance universally accessible through AI-powered multilingual support and community-centered care.</p>
+                    <p class="text-sm text-gray-400">स्वास्थ्य ज्ञान सबका अधिकार - आपके समुदाय का स्वास्थ्य साथी</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-headline font-semibold mb-4">Quick Access</h3>
+                    <ul class="space-y-2">
+                        <li><a href="ai_chat_interface_health_conversation_portal.html" class="text-gray-300 hover:text-primary transition-gentle">AI Health Chat</a></li>
+                        <li><a href="healthcare_access_navigator.html" class="text-gray-300 hover:text-primary transition-gentle">Find Healthcare</a></li>
+                        <li><a href="emergency_response_center.html" class="text-gray-300 hover:text-primary transition-gentle">Emergency Help</a></li>
+                        <li><a href="personal_health_tracker.html" class="text-gray-300 hover:text-primary transition-gentle">Health Tracker</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h3 class="font-headline font-semibold mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><span class="text-gray-300">Emergency: 102</span></li>
+                        <li><span class="text-gray-300">Health Helpline: 104</span></li>
+                        <li><span class="text-gray-300">Mental Health: 9152987821</span></li>
+                        <li><span class="text-gray-300">Available 24/7</span></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400 text-sm">© 2025 HealthBridge AI. All Rights Reserved. | Certified by Ministry of Health & Family Welfare, Government of India</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Initialize dashboard data
+        document.addEventListener('DOMContentLoaded', function() {
+            // Simulate real-time updates
+            setInterval(updateHealthStatus, 30000); // Update every 30 seconds
+            
+            // Initialize location-based data
+            loadLocationData();
+        });
+
+        function updateHealthStatus() {
+            // Simulate real-time health status updates
+            console.log('Updating health status...');
+        }
+
+        function loadLocationData() {
+            // Load location-specific health data
+            console.log('Loading location-based health data...');
+        }
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

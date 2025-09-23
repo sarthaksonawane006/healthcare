@@ -28,7 +28,7 @@ This is a complete AI-powered health chatbot that integrates with Google's Gemin
 ### 2. Configure the API Key
 
 1. Open the file: `public/config.js`
-2. Replace `YOUR_GEMINI_API_KEY_HERE` with your actual API key:
+2. Replace `AIzaSyBcQBXJiUTTLPL-MApXDXQpXR43U1Kf8js` with your actual API key:
 
 ```javascript
 GEMINI_API_KEY: 'your-actual-api-key-here',

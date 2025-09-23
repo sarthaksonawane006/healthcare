@@ -1,16 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>AI Health Chat - HealthBridge AI</title>
     <link rel="stylesheet" href="../css/main.css" />
-    <meta name="description" content="Chat with our AI health companion. Get instant answers about symptoms, diseases, and health concerns." />
-    <meta name="keywords" content="AI health chat, medical consultation, symptom checker, health guidance, disease information" />
-    
+    <meta name="description"
+        content="Chat with our AI health companion. Get instant answers about symptoms, diseases, and health concerns." />
+    <meta name="keywords"
+        content="AI health chat, medical consultation, symptom checker, health guidance, disease information" />
+
     <!-- Load the simple chatbot -->
     <script src="../public/simple-chatbot.js"></script>
 </head>
+
 <body class="bg-background font-body">
     <!-- Navigation Header -->
     <nav class="bg-surface shadow-card sticky top-0 z-50">
@@ -20,9 +24,9 @@
                 <div class="flex items-center">
                     <div class="flex-shrink-0">
                         <svg class="h-10 w-10 text-primary" viewBox="0 0 40 40" fill="currentColor">
-                            <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2"/>
-                            <path d="M20 8v24M8 20h24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            <circle cx="20" cy="20" r="6" fill="currentColor" opacity="0.3"/>
+                            <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2" />
+                            <path d="M20 8v24M8 20h24" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                            <circle cx="20" cy="20" r="6" fill="currentColor" opacity="0.3" />
                         </svg>
                     </div>
                     <div class="ml-3">
@@ -34,20 +38,31 @@
                 <!-- Desktop Navigation -->
                 <div class="hidden md:block">
                     <div class="ml-10 flex items-baseline space-x-4">
-                        <a href="homepage_ai_health_companion_hub.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">Home</a>
-                        <a href="ai_chat_interface_health_conversation_portal.html" class="text-primary font-medium px-3 py-2 rounded-md text-sm">AI Chat</a>
-                        <a href="regional_health_intelligence_dashboard.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">Health Alerts</a>
-                        <a href="healthcare_access_navigator.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">Find Care</a>
-                        <a href="personal_health_tracker.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">Health Tracker</a>
-                        <a href="emergency_response_center.html" class="bg-error text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-error-600 transition-gentle">Emergency</a>
+                        <a href="homepage_ai_health_companion_hub.html"
+                            class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">Home</a>
+                        <a href="ai_chat_interface_health_conversation_portal.html"
+                            class="text-primary font-medium px-3 py-2 rounded-md text-sm">AI Chat</a>
+                        <a href="regional_health_intelligence_dashboard.html"
+                            class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">Health
+                            Alerts</a>
+                        <a href="healthcare_access_navigator.html"
+                            class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">Find
+                            Care</a>
+                        <a href="personal_health_tracker.html"
+                            class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-gentle">Health
+                            Tracker</a>
+                        <a href="emergency_response_center.html"
+                            class="bg-error text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-error-600 transition-gentle">Emergency</a>
                     </div>
                 </div>
 
                 <!-- Mobile menu button -->
                 <div class="md:hidden">
-                    <button type="button" class="text-text-secondary hover:text-primary p-2" onclick="toggleMobileMenu()" title="Toggle Menu">
+                    <button type="button" class="text-text-secondary hover:text-primary p-2"
+                        onclick="toggleMobileMenu()" title="Toggle Menu">
                         <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
                         </svg>
                     </button>
                 </div>
@@ -57,12 +72,20 @@
         <!-- Mobile Navigation Menu -->
         <div id="mobile-menu" class="md:hidden hidden bg-surface border-t border-border">
             <div class="px-2 pt-2 pb-3 space-y-1">
-                <a href="homepage_ai_health_companion_hub.html" class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">Home</a>
-                <a href="ai_chat_interface_health_conversation_portal.html" class="text-primary font-medium block px-3 py-2 rounded-md text-base">AI Chat</a>
-                <a href="regional_health_intelligence_dashboard.html" class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">Health Alerts</a>
-                <a href="healthcare_access_navigator.html" class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">Find Care</a>
-                <a href="personal_health_tracker.html" class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">Health Tracker</a>
-                <a href="emergency_response_center.html" class="bg-error text-white block px-3 py-2 rounded-md text-base font-medium">Emergency</a>
+                <a href="homepage_ai_health_companion_hub.html"
+                    class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">Home</a>
+                <a href="ai_chat_interface_health_conversation_portal.html"
+                    class="text-primary font-medium block px-3 py-2 rounded-md text-base">AI Chat</a>
+                <a href="regional_health_intelligence_dashboard.html"
+                    class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">Health
+                    Alerts</a>
+                <a href="healthcare_access_navigator.html"
+                    class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">Find Care</a>
+                <a href="personal_health_tracker.html"
+                    class="text-text-secondary hover:text-primary block px-3 py-2 rounded-md text-base">Health
+                    Tracker</a>
+                <a href="emergency_response_center.html"
+                    class="bg-error text-white block px-3 py-2 rounded-md text-base font-medium">Emergency</a>
             </div>
         </div>
     </nav>
@@ -76,7 +99,8 @@
                 <div class="flex items-center mb-4">
                     <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center mr-4">
                         <svg class="h-6 w-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
                         </svg>
                     </div>
                     <div>
@@ -84,9 +108,11 @@
                         <p class="text-sm text-text-secondary">स्वास्थ्य सहायक</p>
                     </div>
                 </div>
-                
+
                 <!-- Language Selector -->
-                <select id="language-selector" class="w-full bg-background border border-border rounded-lg px-3 py-2 text-sm text-text-secondary focus:border-primary focus:ring-2 focus:ring-primary-100 focus:outline-none" onchange="changeLanguage(this.value)" title="Select Language">
+                <select id="language-selector"
+                    class="w-full bg-background border border-border rounded-lg px-3 py-2 text-sm text-text-secondary focus:border-primary focus:ring-2 focus:ring-primary-100 focus:outline-none"
+                    onchange="changeLanguage(this.value)" title="Select Language">
                     <option value="en">English</option>
                     <option value="hi">हिंदी</option>
                     <option value="bn">বাংলা</option>
@@ -101,10 +127,13 @@
             <div class="p-6 border-b border-border">
                 <h3 class="font-headline font-medium text-text-primary mb-4">Quick Topics</h3>
                 <div class="space-y-2">
-                    <button class="w-full text-left p-3 bg-primary-50 rounded-lg hover:bg-primary-100 transition-gentle" onclick="selectTopic('child-health')">
+                    <button class="w-full text-left p-3 bg-primary-50 rounded-lg hover:bg-primary-100 transition-gentle"
+                        onclick="selectTopic('child-health')">
                         <div class="flex items-center">
-                            <svg class="h-5 w-5 text-primary mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            <svg class="h-5 w-5 text-primary mr-3" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
                             </svg>
                             <div>
                                 <p class="font-medium text-text-primary">Child Health</p>
@@ -112,11 +141,13 @@
                             </div>
                         </div>
                     </button>
-                    
-                    <button class="w-full text-left p-3 bg-accent-50 rounded-lg hover:bg-accent-100 transition-gentle" onclick="selectTopic('women-health')">
+
+                    <button class="w-full text-left p-3 bg-accent-50 rounded-lg hover:bg-accent-100 transition-gentle"
+                        onclick="selectTopic('women-health')">
                         <div class="flex items-center">
                             <svg class="h-5 w-5 text-accent mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197m13.5-9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197m13.5-9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z" />
                             </svg>
                             <div>
                                 <p class="font-medium text-text-primary">Women's Health</p>
@@ -124,11 +155,15 @@
                             </div>
                         </div>
                     </button>
-                    
-                    <button class="w-full text-left p-3 bg-secondary-50 rounded-lg hover:bg-secondary-100 transition-gentle" onclick="selectTopic('chronic-conditions')">
+
+                    <button
+                        class="w-full text-left p-3 bg-secondary-50 rounded-lg hover:bg-secondary-100 transition-gentle"
+                        onclick="selectTopic('chronic-conditions')">
                         <div class="flex items-center">
-                            <svg class="h-5 w-5 text-secondary mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                            <svg class="h-5 w-5 text-secondary mr-3" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                             </svg>
                             <div>
                                 <p class="font-medium text-text-primary">Chronic Conditions</p>
@@ -136,11 +171,14 @@
                             </div>
                         </div>
                     </button>
-                    
-                    <button class="w-full text-left p-3 bg-success-50 rounded-lg hover:bg-success-100 transition-gentle" onclick="selectTopic('mental-wellness')">
+
+                    <button class="w-full text-left p-3 bg-success-50 rounded-lg hover:bg-success-100 transition-gentle"
+                        onclick="selectTopic('mental-wellness')">
                         <div class="flex items-center">
-                            <svg class="h-5 w-5 text-success mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                            <svg class="h-5 w-5 text-success mr-3" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
                             </svg>
                             <div>
                                 <p class="font-medium text-text-primary">Mental Wellness</p>
@@ -178,7 +216,9 @@
                 <div class="flex items-center">
                     <!-- AI Avatar -->
                     <div class="w-10 h-10 bg-gradient-healing rounded-full flex items-center justify-center mr-3">
-                        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?q=80&w=100&auto=format&fit=crop&ixlib=rb-4.0.3" alt="AI Health Assistant Avatar" class="w-8 h-8 rounded-full object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3985163/pexels-photo-3985163.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&dpr=2'; this.onerror=null;" />
+                        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?q=80&w=100&auto=format&fit=crop&ixlib=rb-4.0.3"
+                            alt="AI Health Assistant Avatar" class="w-8 h-8 rounded-full object-cover" loading="lazy"
+                            onerror="this.src='https://images.pexels.com/photos/3985163/pexels-photo-3985163.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&dpr=2'; this.onerror=null;" />
                     </div>
                     <div>
                         <h2 class="font-headline font-medium text-text-primary">Dr. Priya AI</h2>
@@ -188,17 +228,21 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Chat Options -->
                 <div class="flex items-center space-x-2">
-                    <button class="p-2 text-text-secondary hover:text-primary transition-gentle" onclick="toggleSymptomChecker()" title="Symptom Checker">
+                    <button class="p-2 text-text-secondary hover:text-primary transition-gentle"
+                        onclick="toggleSymptomChecker()" title="Symptom Checker">
                         <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                         </svg>
                     </button>
-                    <button class="lg:hidden p-2 text-text-secondary hover:text-primary transition-gentle" onclick="toggleSidebar()" title="Toggle Menu">
+                    <button class="lg:hidden p-2 text-text-secondary hover:text-primary transition-gentle"
+                        onclick="toggleSidebar()" title="Toggle Menu">
                         <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
                         </svg>
                     </button>
                 </div>
@@ -208,22 +252,31 @@
             <div id="chat-messages" class="flex-1 overflow-y-auto p-4 space-y-4 bg-background">
                 <!-- Welcome Message -->
                 <div class="flex items-start">
-                    <div class="w-8 h-8 bg-primary-100 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                    <div
+                        class="w-8 h-8 bg-primary-100 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
                         <svg class="h-4 w-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
                         </svg>
                     </div>
                     <div class="bg-surface rounded-2xl rounded-tl-sm p-4 shadow-card max-w-md">
-                        <p class="text-text-primary mb-2">Hello! I'm Dr. Priya, your AI health assistant. I can help you with questions about diseases, symptoms, and health guidance.</p>
+                        <p class="text-text-primary mb-2">Hello! I'm Dr. Priya, your AI health assistant. I can help you
+                            with questions about diseases, symptoms, and health guidance.</p>
                         <p class="text-sm text-text-secondary">What health concerns can I help you with today?</p>
                         <div class="mt-3 flex flex-wrap gap-2">
-                            <button class="px-3 py-1 bg-primary-50 text-primary text-sm rounded-full hover:bg-primary-100 transition-gentle" onclick="sendQuickMessage('I have a headache and fever')">
+                            <button
+                                class="px-3 py-1 bg-primary-50 text-primary text-sm rounded-full hover:bg-primary-100 transition-gentle"
+                                onclick="sendQuickMessage('I have a headache and fever')">
                                 Fever & Headache
                             </button>
-                            <button class="px-3 py-1 bg-accent-50 text-accent text-sm rounded-full hover:bg-accent-100 transition-gentle" onclick="sendQuickMessage('Tell me about diabetes')">
+                            <button
+                                class="px-3 py-1 bg-accent-50 text-accent text-sm rounded-full hover:bg-accent-100 transition-gentle"
+                                onclick="sendQuickMessage('Tell me about diabetes')">
                                 About Diabetes
                             </button>
-                            <button class="px-3 py-1 bg-secondary-50 text-secondary text-sm rounded-full hover:bg-secondary-100 transition-gentle" onclick="sendQuickMessage('What is high blood pressure?')">
+                            <button
+                                class="px-3 py-1 bg-secondary-50 text-secondary text-sm rounded-full hover:bg-secondary-100 transition-gentle"
+                                onclick="sendQuickMessage('What is high blood pressure?')">
                                 Blood Pressure
                             </button>
                         </div>
@@ -239,16 +292,25 @@
                         <!-- Body Diagram -->
                         <div class="text-center">
                             <div class="relative inline-block">
-                                <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?q=80&w=300&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Human body diagram for symptom selection" class="w-48 h-64 object-contain mx-auto" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3985163/pexels-photo-3985163.jpeg?auto=compress&cs=tinysrgb&w=300&h=400&dpr=2'; this.onerror=null;" />
-                                
+                                <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?q=80&w=300&auto=format&fit=crop&ixlib=rb-4.0.3"
+                                    alt="Human body diagram for symptom selection"
+                                    class="w-48 h-64 object-contain mx-auto" loading="lazy"
+                                    onerror="this.src='https://images.pexels.com/photos/3985163/pexels-photo-3985163.jpeg?auto=compress&cs=tinysrgb&w=300&h=400&dpr=2'; this.onerror=null;" />
+
                                 <!-- Clickable body parts -->
-                                <button class="absolute top-8 left-1/2 transform -translate-x-1/2 w-8 h-8 bg-primary bg-opacity-20 rounded-full hover:bg-opacity-40 transition-gentle" onclick="selectBodyPart('head')" title="Head"></button>
-                                <button class="absolute top-16 left-1/2 transform -translate-x-1/2 w-12 h-8 bg-primary bg-opacity-20 rounded-full hover:bg-opacity-40 transition-gentle" onclick="selectBodyPart('chest')" title="Chest"></button>
-                                <button class="absolute top-24 left-1/2 transform -translate-x-1/2 w-10 h-12 bg-primary bg-opacity-20 rounded-full hover:bg-opacity-40 transition-gentle" onclick="selectBodyPart('abdomen')" title="Abdomen"></button>
+                                <button
+                                    class="absolute top-8 left-1/2 transform -translate-x-1/2 w-8 h-8 bg-primary bg-opacity-20 rounded-full hover:bg-opacity-40 transition-gentle"
+                                    onclick="selectBodyPart('head')" title="Head"></button>
+                                <button
+                                    class="absolute top-16 left-1/2 transform -translate-x-1/2 w-12 h-8 bg-primary bg-opacity-20 rounded-full hover:bg-opacity-40 transition-gentle"
+                                    onclick="selectBodyPart('chest')" title="Chest"></button>
+                                <button
+                                    class="absolute top-24 left-1/2 transform -translate-x-1/2 w-10 h-12 bg-primary bg-opacity-20 rounded-full hover:bg-opacity-40 transition-gentle"
+                                    onclick="selectBodyPart('abdomen')" title="Abdomen"></button>
                             </div>
                             <p class="text-sm text-text-secondary mt-2">Click on body parts to select symptoms</p>
                         </div>
-                        
+
                         <!-- Selected Symptoms -->
                         <div>
                             <h4 class="font-medium text-text-primary mb-3">Selected Symptoms</h4>
@@ -266,44 +328,64 @@
                 <div class="max-w-4xl mx-auto">
                     <div class="flex items-end space-x-3">
                         <!-- Voice Input Button -->
-                        <button id="voice-btn" class="flex-shrink-0 w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center hover:bg-primary-600 transition-gentle" onclick="toggleVoiceInput()" title="Voice Input">
+                        <button id="voice-btn"
+                            class="flex-shrink-0 w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center hover:bg-primary-600 transition-gentle"
+                            onclick="toggleVoiceInput()" title="Voice Input">
                             <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
                             </svg>
                         </button>
 
                         <!-- Text Input -->
                         <div class="flex-1 relative">
-                            <textarea id="message-input" placeholder="Type your health question here... | यहाँ अपना स्वास्थ्य प्रश्न लिखें..." class="w-full px-4 py-3 pr-12 border border-border rounded-2xl resize-none focus:border-primary focus:ring-2 focus:ring-primary-100 focus:outline-none transition-gentle" rows="1" onkeypress="handleKeyPress(event)"></textarea>
-                            
+                            <textarea id="message-input"
+                                placeholder="Type your health question here... | यहाँ अपना स्वास्थ्य प्रश्न लिखें..."
+                                class="w-full px-4 py-3 pr-12 border border-border rounded-2xl resize-none focus:border-primary focus:ring-2 focus:ring-primary-100 focus:outline-none transition-gentle"
+                                rows="1" onkeypress="handleKeyPress(event)"></textarea>
+
                             <!-- Attachment Button -->
-                            <button class="absolute right-3 bottom-3 text-text-secondary hover:text-primary transition-gentle" onclick="attachFile()" title="Attach File">
+                            <button
+                                class="absolute right-3 bottom-3 text-text-secondary hover:text-primary transition-gentle"
+                                onclick="attachFile()" title="Attach File">
                                 <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13" />
                                 </svg>
                             </button>
                         </div>
 
                         <!-- Send Button -->
-                        <button id="send-btn" class="flex-shrink-0 w-12 h-12 bg-accent text-white rounded-full flex items-center justify-center hover:bg-accent-600 transition-gentle" onclick="sendMessage()" title="Send Message">
+                        <button id="send-btn"
+                            class="flex-shrink-0 w-12 h-12 bg-accent text-white rounded-full flex items-center justify-center hover:bg-accent-600 transition-gentle"
+                            title="Send Message">
                             <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
                             </svg>
                         </button>
                     </div>
 
                     <!-- Quick Actions -->
                     <div class="flex flex-wrap gap-2 mt-3">
-                        <button class="px-3 py-1 bg-primary-50 text-primary text-sm rounded-full hover:bg-primary-100 transition-gentle" onclick="quickMessage('I have a headache')">
+                        <button
+                            class="px-3 py-1 bg-primary-50 text-primary text-sm rounded-full hover:bg-primary-100 transition-gentle"
+                            onclick="quickMessage('I have a headache')">
                             Headache
                         </button>
-                        <button class="px-3 py-1 bg-accent-50 text-accent text-sm rounded-full hover:bg-accent-100 transition-gentle" onclick="quickMessage('Fever symptoms')">
+                        <button
+                            class="px-3 py-1 bg-accent-50 text-accent text-sm rounded-full hover:bg-accent-100 transition-gentle"
+                            onclick="quickMessage('Fever symptoms')">
                             Fever
                         </button>
-                        <button class="px-3 py-1 bg-secondary-50 text-secondary text-sm rounded-full hover:bg-secondary-100 transition-gentle" onclick="quickMessage('Stomach pain')">
+                        <button
+                            class="px-3 py-1 bg-secondary-50 text-secondary text-sm rounded-full hover:bg-secondary-100 transition-gentle"
+                            onclick="quickMessage('Stomach pain')">
                             Stomach Pain
                         </button>
-                        <button class="px-3 py-1 bg-success-50 text-success text-sm rounded-full hover:bg-success-100 transition-gentle" onclick="quickMessage('Feeling anxious')">
+                        <button
+                            class="px-3 py-1 bg-success-50 text-success text-sm rounded-full hover:bg-success-100 transition-gentle"
+                            onclick="quickMessage('Feeling anxious')">
                             Anxiety
                         </button>
                     </div>
@@ -322,35 +404,39 @@
 
     <!-- Fixed Emergency Button -->
     <div class="fixed bottom-6 right-6 z-50">
-        <a href="emergency_response_center.html" class="bg-error text-white p-4 rounded-full shadow-modal hover:bg-error-600 transition-gentle flex items-center justify-center">
+        <a href="emergency_response_center.html"
+            class="bg-error text-white p-4 rounded-full shadow-modal hover:bg-error-600 transition-gentle flex items-center justify-center">
             <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z" />
             </svg>
             <span class="sr-only">Emergency Help</span>
         </a>
     </div>
-
-    <script>
+    <script src="../public/chatbot-service.js"></script>
+    <script type="module">
         // Global variables
-        let chatbot;
+        import { ChatbotService } from "../public/chatbot-service.js";
+        const chatbot = new ChatbotService();
+        document.getElementById('send-btn').addEventListener('click', sendMessage);
         let isProcessing = false;
         let selectedSymptoms = [];
 
         // Initialize when page loads
-        document.addEventListener('DOMContentLoaded', function() {
+        document.addEventListener('DOMContentLoaded', function () {
             // Initialize the simple chatbot
             chatbot = new SimpleHealthChatbot();
-            
+
             // Focus on input
             const messageInput = document.getElementById('message-input');
             messageInput.focus();
-            
+
             // Auto-resize textarea
-            messageInput.addEventListener('input', function() {
+            messageInput.addEventListener('input', function () {
                 this.style.height = 'auto';
                 this.style.height = Math.min(this.scrollHeight, 120) + 'px';
             });
-            
+
             console.log('Health chatbot initialized');
         });
 
@@ -375,7 +461,7 @@
                 'chronic-conditions': 'How do I manage chronic conditions?',
                 'mental-wellness': 'I need help with mental health and wellness'
             };
-            
+
             sendQuickMessage(messages[topic] || 'I need health information');
         }
 
@@ -392,12 +478,12 @@
                 recognition.continuous = false;
                 recognition.interimResults = false;
                 recognition.lang = 'en-US';
-                
-                recognition.onresult = function(event) {
+
+                recognition.onresult = function (event) {
                     const transcript = event.results[0][0].transcript;
                     document.getElementById('message-input').value = transcript;
                 };
-                
+
                 recognition.start();
             } else {
                 alert('Voice recognition not supported in this browser');
@@ -419,7 +505,7 @@
                 'chest': ['Chest pain', 'Shortness of breath', 'Cough'],
                 'abdomen': ['Stomach pain', 'Nausea', 'Bloating']
             };
-            
+
             if (symptoms[part]) {
                 symptoms[part].forEach(symptom => {
                     if (!selectedSymptoms.includes(symptom)) {
@@ -434,11 +520,11 @@
         function updateSelectedSymptoms() {
             const container = document.getElementById('selected-symptoms');
             if (!container) return;
-            
+
             if (selectedSymptoms.length === 0) {
                 container.innerHTML = '<p class="text-sm text-text-secondary">No symptoms selected yet</p>';
             } else {
-                container.innerHTML = selectedSymptoms.map(symptom => 
+                container.innerHTML = selectedSymptoms.map(symptom =>
                     `<div class="flex items-center justify-between bg-primary-50 px-3 py-2 rounded-lg">
                         <span class="text-sm text-text-primary">${symptom}</span>
                         <button onclick="removeSymptom('${symptom}')" class="text-text-secondary hover:text-error">×</button>
@@ -459,7 +545,7 @@
                 alert('Please select at least one symptom');
                 return;
             }
-            
+
             const message = `I have these symptoms: ${selectedSymptoms.join(', ')}. What could this be?`;
             sendQuickMessage(message);
             toggleSymptomChecker();
@@ -502,45 +588,45 @@
         // Main send message function
         async function sendMessage() {
             if (isProcessing) return;
-            
+
             const messageInput = document.getElementById('message-input');
             const message = messageInput.value.trim();
-            
+
             if (!message) return;
-            
+
             // Disable input
             isProcessing = true;
             const sendBtn = document.getElementById('send-btn');
             sendBtn.disabled = true;
             messageInput.disabled = true;
-            
+
             try {
                 // Add user message
                 addMessageToChat(message, 'user');
-                
+
                 // Clear input
                 messageInput.value = '';
                 messageInput.style.height = 'auto';
-                
+
                 // Show typing
                 showTypingIndicator();
-                
+
                 // Get AI response
                 const response = await chatbot.chat(message);
-                
+
                 // Remove typing
                 removeTypingIndicator();
-                
+
                 if (response.success) {
                     addMessageToChat(response.message, 'ai');
-                    
+
                     if (response.isEmergency) {
                         showEmergencyAlert();
                     }
                 } else {
                     addMessageToChat(response.message || 'Sorry, I had an error. Please try again.', 'error');
                 }
-                
+
             } catch (error) {
                 console.error('Chat error:', error);
                 removeTypingIndicator();
@@ -558,7 +644,7 @@
         function addMessageToChat(message, sender) {
             const chatMessages = document.getElementById('chat-messages');
             const messageDiv = document.createElement('div');
-            
+
             if (sender === 'user') {
                 messageDiv.className = 'flex items-start justify-end';
                 messageDiv.innerHTML = `
@@ -589,7 +675,7 @@
                     </div>
                 `;
             }
-            
+
             chatMessages.appendChild(messageDiv);
             chatMessages.scrollTop = chatMessages.scrollHeight;
         }
@@ -626,7 +712,7 @@
                 </div>
             `;
             document.body.appendChild(alert);
-            
+
             setTimeout(() => alert.remove(), 5000);
         }
 
@@ -656,5 +742,7 @@
             document.getElementById('message-input').focus();
         }
     </script>
+    <script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
 </body>
+
 </html>

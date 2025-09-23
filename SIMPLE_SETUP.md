@@ -10,8 +10,8 @@
 
 ### Step 2: Add Your API Key
 1. Open the file: `public/simple-chatbot.js`
-2. Find line 4: `this.apiKey = 'YOUR_GEMINI_API_KEY_HERE';`
-3. Replace `YOUR_GEMINI_API_KEY_HERE` with your actual API key
+2. Find line 4: `this.apiKey = 'AIzaSyBcQBXJiUTTLPL-MApXDXQpXR43U1Kf8js';`
+3. Replace `AIzaSyBcQBXJiUTTLPL-MApXDXQpXR43U1Kf8js` with your actual API key
 4. Save the file
 
 ### Step 3: Test the Chatbot

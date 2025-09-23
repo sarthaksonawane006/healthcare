@@ -400,7 +400,7 @@ Respond as Dr. Priya would - knowledgeable, caring, and specific to their situat
     
     // Call Gemini API
     async callGeminiAPI(prompt) {
-        if (this.apiKey === 'YOUR_GEMINI_API_KEY_HERE') {
+        if (this.apiKey === 'AIzaSyBcQBXJiUTTLPL-MApXDXQpXR43U1Kf8js') {
             throw new Error('Please configure your Gemini API key in the chatbot code');
         }
         

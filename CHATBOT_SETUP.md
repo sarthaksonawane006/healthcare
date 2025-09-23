@@ -58,7 +58,7 @@ Try these sample questions:
 2. Open `public/simple-chatbot.js`
 3. Replace the API key on line 4:
 ```javascript
-this.apiKey = 'YOUR_ACTUAL_GEMINI_API_KEY_HERE';
+this.apiKey = 'AIzaSyBcQBXJiUTTLPL-MApXDXQpXR43U1Kf8js';
 ```
 
 ### Without API Key:

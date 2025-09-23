@@ -1,7 +1,7 @@
 // Health AI Chatbot Configuration
-const CONFIG = {
+export const CONFIG = {
     // Gemini API Configuration
-    GEMINI_API_KEY: 'YOUR_GEMINI_API_KEY_HERE', // Replace with your actual API key
+    GEMINI_API_KEY: 'AIzaSyBcQBXJiUTTLPL-MApXDXQpXR43U1Kf8js', // Replace with your actual API key
     GEMINI_API_URL: 'https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent',
     
     // Chat Configuration

@@ -1,0 +1,248 @@
+{
+  "symptoms": {
+    "fever": {
+      "name": {
+        "en": "Fever",
+        "hi": "बुखार"
+      },
+      "description": {
+        "en": "Body temperature above normal range (98.6°F/37°C)",
+        "hi": "सामान्य तापमान (98.6°F/37°C) से अधिक शरीर का तापमान"
+      },
+      "commonCauses": {
+        "en": ["Viral infections", "Bacterial infections", "Heat exhaustion", "Certain medications"],
+        "hi": ["वायरल संक्रमण", "बैक्टीरियल संक्रमण", "गर्मी से थकावट", "कुछ दवाएं"]
+      },
+      "homeRemedies": {
+        "en": ["Rest and hydration", "Cool compress", "Light clothing", "Monitor temperature"],
+        "hi": ["आराम और पानी पीना", "ठंडी पट्टी", "हल्के कपड़े", "तापमान की जांच"]
+      },
+      "seekHelp": {
+        "en": "Seek medical attention if fever exceeds 104°F (40°C), lasts more than 3 days, or accompanied by severe symptoms",
+        "hi": "यदि बुखार 104°F (40°C) से अधिक हो, 3 दिन से अधिक रहे, या गंभीर लक्षणों के साथ हो तो चिकित्सा सहायता लें"
+      }
+    },
+    "headache": {
+      "name": {
+        "en": "Headache",
+        "hi": "सिरदर्द"
+      },
+      "description": {
+        "en": "Pain or discomfort in the head or neck area",
+        "hi": "सिर या गर्दन के क्षेत्र में दर्द या असुविधा"
+      },
+      "types": {
+        "en": ["Tension headache", "Migraine", "Cluster headache", "Sinus headache"],
+        "hi": ["तनाव सिरदर्द", "माइग्रेन", "क्लस्टर सिरदर्द", "साइनस सिरदर्द"]
+      },
+      "commonCauses": {
+        "en": ["Stress", "Dehydration", "Lack of sleep", "Eye strain", "Hunger"],
+        "hi": ["तनाव", "निर्जलीकरण", "नींद की कमी", "आंखों का तनाव", "भूख"]
+      },
+      "homeRemedies": {
+        "en": ["Rest in dark room", "Hydrate", "Apply cold/warm compress", "Gentle massage"],
+        "hi": ["अंधेरे कमरे में आराम", "पानी पीएं", "ठंडी/गर्म पट्टी लगाएं", "हल्की मालिश"]
+      }
+    },
+    "stomachPain": {
+      "name": {
+        "en": "Stomach Pain",
+        "hi": "पेट दर्द"
+      },
+      "description": {
+        "en": "Pain or discomfort in the abdominal area",
+        "hi": "पेट के क्षेत्र में दर्द या असुविधा"
+      },
+      "commonCauses": {
+        "en": ["Indigestion", "Gas", "Food poisoning", "Gastritis", "Stress"],
+        "hi": ["अपच", "गैस", "खाद्य विषाक्तता", "गैस्ट्राइटिस", "तनाव"]
+      },
+      "homeRemedies": {
+        "en": ["Rest", "Clear fluids", "BRAT diet", "Avoid dairy", "Heat pad"],
+        "hi": ["आराम", "साफ तरल पदार्थ", "सादा भोजन", "डेयरी से बचें", "गर्म पट्टी"]
+      }
+    },
+    "cough": {
+      "name": {
+        "en": "Cough",
+        "hi": "खांसी"
+      },
+      "description": {
+        "en": "Reflex action to clear throat and breathing passage",
+        "hi": "गले और सांस की नली को साफ करने के लिए प्रतिवर्त क्रिया"
+      },
+      "types": {
+        "en": ["Dry cough", "Wet cough", "Chronic cough"],
+        "hi": ["सूखी खांसी", "कफ वाली खांसी", "पुरानी खांसी"]
+      },
+      "homeRemedies": {
+        "en": ["Honey and warm water", "Steam inhalation", "Stay hydrated", "Throat lozenges"],
+        "hi": ["शहद और गर्म पानी", "भाप लेना", "पानी पीते रहें", "गले की गोलियां"]
+      }
+    }
+  },
+  "conditions": {
+    "diabetes": {
+      "name": {
+        "en": "Diabetes",
+        "hi": "मधुमेह"
+      },
+      "description": {
+        "en": "A group of metabolic disorders characterized by high blood sugar levels",
+        "hi": "उच्च रक्त शर्करा के स्तर की विशेषता वाले चयापचय संबंधी विकारों का समूह"
+      },
+      "types": {
+        "en": ["Type 1 Diabetes", "Type 2 Diabetes", "Gestational Diabetes"],
+        "hi": ["टाइप 1 मधुमेह", "टाइप 2 मधुमेह", "गर्भावस्था मधुमेह"]
+      },
+      "management": {
+        "en": ["Regular blood sugar monitoring", "Healthy diet", "Regular exercise", "Medication compliance"],
+        "hi": ["नियमित रक्त शर्करा की जांच", "स्वस्थ आहार", "नियमित व्यायाम", "दवा का पालन"]
+      }
+    },
+    "hypertension": {
+      "name": {
+        "en": "High Blood Pressure",
+        "hi": "उच्च रक्तचाप"
+      },
+      "description": {
+        "en": "A condition where blood pressure in arteries is persistently elevated",
+        "hi": "एक स्थिति जहां धमनियों में रक्तचाप लगातार बढ़ा रहता है"
+      },
+      "management": {
+        "en": ["Low sodium diet", "Regular exercise", "Weight management", "Stress reduction", "Medication"],
+        "hi": ["कम नमक का आहार", "नियमित व्यायाम", "वजन प्रबंधन", "तनाव कम करना", "दवा"]
+      }
+    }
+  },
+  "childHealth": {
+    "vaccinations": {
+      "name": {
+        "en": "Child Vaccination Schedule",
+        "hi": "बच्चों का टीकाकरण कार्यक्रम"
+      },
+      "schedule": {
+        "birth": {
+          "en": ["BCG", "Hepatitis B", "OPV"],
+          "hi": ["बीसीजी", "हेपेटाइटिस बी", "ओपीवी"]
+        },
+        "6weeks": {
+          "en": ["DPT", "Hepatitis B", "Hib", "OPV", "PCV"],
+          "hi": ["डीपीटी", "हेपेटाइटिस बी", "हिब", "ओपीवी", "पीसीवी"]
+        },
+        "10weeks": {
+          "en": ["DPT", "Hib", "OPV", "PCV"],
+          "hi": ["डीपीटी", "हिब", "ओपीवी", "पीसीवी"]
+        }
+      }
+    },
+    "commonIssues": {
+      "teething": {
+        "name": {
+          "en": "Teething",
+          "hi": "दांत निकलना"
+        },
+        "symptoms": {
+          "en": ["Drooling", "Irritability", "Chewing on objects", "Mild fever"],
+          "hi": ["लार गिराना", "चिड़चिड़ाहट", "चीजों को चबाना", "हल्का बुखार"]
+        },
+        "relief": {
+          "en": ["Teething toys", "Cold washcloth", "Gentle gum massage", "Pain relief if needed"],
+          "hi": ["दांत निकलने के खिलौने", "ठंडा कपड़ा", "मसूड़ों की हल्की मालिश", "जरूरत पड़ने पर दर्द निवारक"]
+        }
+      }
+    }
+  },
+  "womensHealth": {
+    "pregnancy": {
+      "name": {
+        "en": "Pregnancy Care",
+        "hi": "गर्भावस्था की देखभाल"
+      },
+      "prenatalCare": {
+        "en": ["Regular checkups", "Healthy diet", "Prenatal vitamins", "Avoid harmful substances"],
+        "hi": ["नियमित जांच", "स्वस्थ आहार", "प्रसवपूर्व विटामिन", "हानिकारक पदार्थों से बचें"]
+      }
+    },
+    "menstrualHealth": {
+      "name": {
+        "en": "Menstrual Health",
+        "hi": "मासिक धर्म स्वास्थ्य"
+      },
+      "tips": {
+        "en": ["Maintain hygiene", "Use safe products", "Track cycle", "Manage pain naturally"],
+        "hi": ["स्वच्छता बनाए रखें", "सुरक्षित उत्पादों का उपयोग", "चक्र को ट्रैक करें", "दर्द का प्राकृतिक प्रबंधन"]
+      }
+    }
+  },
+  "mentalHealth": {
+    "stress": {
+      "name": {
+        "en": "Stress Management",
+        "hi": "तनाव प्रबंधन"
+      },
+      "techniques": {
+        "en": ["Deep breathing", "Meditation", "Exercise", "Time management", "Social support"],
+        "hi": ["गहरी सांस लेना", "ध्यान", "व्यायाम", "समय प्रबंधन", "सामाजिक समर्थन"]
+      }
+    },
+    "anxiety": {
+      "name": {
+        "en": "Anxiety",
+        "hi": "चिंता"
+      },
+      "copingStrategies": {
+        "en": ["Mindfulness", "Regular sleep", "Limit caffeine", "Talk to someone", "Professional help"],
+        "hi": ["सचेतना", "नियमित नींद", "कैफीन सीमित करें", "किसी से बात करें", "पेशेवर मदद"]
+      }
+    }
+  },
+  "emergencySymptoms": {
+    "seekImmediateHelp": {
+      "en": [
+        "Chest pain or pressure",
+        "Difficulty breathing",
+        "Sudden severe headache",
+        "Loss of consciousness",
+        "Severe bleeding",
+        "Signs of stroke (FAST)",
+        "High fever with stiff neck",
+        "Severe abdominal pain"
+      ],
+      "hi": [
+        "छाती में दर्द या दबाव",
+        "सांस लेने में कठिनाई",
+        "अचानक तेज सिरदर्द",
+        "बेहोशी",
+        "गंभीर रक्तस्राव",
+        "स्ट्रोक के लक्षण",
+        "गर्दन में अकड़न के साथ तेज बुखार",
+        "गंभीर पेट दर्द"
+      ]
+    }
+  },
+  "healthTips": {
+    "general": {
+      "en": [
+        "Drink plenty of water throughout the day",
+        "Eat a balanced diet with fruits and vegetables",
+        "Get regular exercise - at least 30 minutes daily",
+        "Maintain good sleep hygiene",
+        "Practice stress management techniques",
+        "Regular health check-ups",
+        "Avoid smoking and limit alcohol",
+        "Maintain good hygiene practices"
+      ],
+      "hi": [
+        "दिन भर में भरपूर पानी पिएं",
+        "फल और सब्जियों के साथ संतुलित आहार लें",
+        "नियमित व्यायाम करें - दैनिक कम से कम 30 मिनट",
+        "अच्छी नींद की आदतें बनाए रखें",
+        "तनाव प्रबंधन तकनीकों का अभ्यास करें",
+        "नियमित स्वास्थ्य जांच कराएं",
+        "धूम्रपान से बचें और शराब सीमित करें",
+        "अच्छी स्वच्छता प्रथाओं को बनाए रखें"
+      ]
+    }
+  }
+}

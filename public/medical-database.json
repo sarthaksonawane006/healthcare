@@ -1,0 +1,262 @@
+{
+  "diseases": {
+    "diabetes": {
+      "name": "Diabetes Mellitus",
+      "symptoms": ["Excessive thirst", "Frequent urination", "Blurred vision", "Fatigue", "Slow healing wounds", "Unexplained weight loss"],
+      "causes": ["Genetics", "Obesity", "Sedentary lifestyle", "Poor diet", "Age", "High blood pressure"],
+      "treatment": ["Blood sugar monitoring", "Insulin therapy", "Metformin", "Healthy diet", "Regular exercise", "Weight management"],
+      "prevention": ["Maintain healthy weight", "Exercise regularly", "Eat balanced diet", "Limit processed foods", "Regular checkups"],
+      "severity": "chronic",
+      "specialist": "Endocrinologist"
+    },
+    "hypertension": {
+      "name": "High Blood Pressure",
+      "symptoms": ["Headaches", "Shortness of breath", "Nosebleeds", "Chest pain", "Dizziness", "Vision problems"],
+      "causes": ["Genetics", "High sodium diet", "Stress", "Obesity", "Smoking", "Excessive alcohol"],
+      "treatment": ["ACE inhibitors", "Beta blockers", "Diuretics", "Low sodium diet", "Regular exercise", "Stress management"],
+      "prevention": ["Limit salt intake", "Exercise regularly", "Maintain healthy weight", "Reduce stress", "Quit smoking"],
+      "severity": "chronic",
+      "specialist": "Cardiologist"
+    },
+    "asthma": {
+      "name": "Bronchial Asthma",
+      "symptoms": ["Wheezing", "Shortness of breath", "Chest tightness", "Coughing", "Difficulty breathing", "Fatigue"],
+      "causes": ["Allergies", "Air pollution", "Respiratory infections", "Exercise", "Stress", "Weather changes"],
+      "treatment": ["Bronchodilators", "Corticosteroids", "Leukotriene modifiers", "Allergy medications", "Oxygen therapy"],
+      "prevention": ["Avoid triggers", "Use air purifiers", "Take medications as prescribed", "Regular exercise", "Flu vaccination"],
+      "severity": "chronic",
+      "specialist": "Pulmonologist"
+    },
+    "tuberculosis": {
+      "name": "Tuberculosis (TB)",
+      "symptoms": ["Persistent cough", "Blood in sputum", "Night sweats", "Fever", "Weight loss", "Fatigue"],
+      "causes": ["Mycobacterium tuberculosis", "Weakened immune system", "Close contact with TB patient", "Poor ventilation", "Malnutrition"],
+      "treatment": ["Isoniazid", "Rifampin", "Ethambutol", "Pyrazinamide", "DOTS therapy", "Nutritional support"],
+      "prevention": ["BCG vaccination", "Good ventilation", "Avoid close contact", "Proper nutrition", "Early treatment"],
+      "severity": "severe",
+      "specialist": "Pulmonologist"
+    },
+    "malaria": {
+      "name": "Malaria",
+      "symptoms": ["High fever", "Chills", "Sweating", "Headache", "Nausea", "Vomiting", "Body aches"],
+      "causes": ["Plasmodium parasites", "Mosquito bites", "Blood transfusion", "Organ transplant", "Mother to child"],
+      "treatment": ["Antimalarial drugs", "Artemisinin", "Chloroquine", "Quinine", "Supportive care", "Fluid management"],
+      "prevention": ["Use mosquito nets", "Antimalarial prophylaxis", "Insect repellent", "Protective clothing", "Eliminate breeding sites"],
+      "severity": "severe",
+      "specialist": "Infectious Disease Specialist"
+    },
+    "dengue": {
+      "name": "Dengue Fever",
+      "symptoms": ["High fever", "Severe headache", "Eye pain", "Muscle pain", "Joint pain", "Skin rash", "Bleeding"],
+      "causes": ["Dengue virus", "Aedes mosquito bites", "Poor sanitation", "Stagnant water", "Urban areas"],
+      "treatment": ["Paracetamol", "Fluid replacement", "Platelet monitoring", "Avoid aspirin", "Hospital care for severe cases"],
+      "prevention": ["Remove stagnant water", "Use mosquito repellent", "Wear protective clothing", "Community awareness"],
+      "severity": "severe",
+      "specialist": "Infectious Disease Specialist"
+    },
+    "typhoid": {
+      "name": "Typhoid Fever",
+      "symptoms": ["Prolonged fever", "Headache", "Weakness", "Stomach pain", "Loss of appetite", "Rose spots", "Diarrhea"],
+      "causes": ["Salmonella typhi", "Contaminated food", "Contaminated water", "Poor sanitation", "Person to person"],
+      "treatment": ["Antibiotics", "Ciprofloxacin", "Azithromycin", "Fluid replacement", "Rest", "Nutritional support"],
+      "prevention": ["Typhoid vaccination", "Safe drinking water", "Good hygiene", "Proper food handling", "Sanitation"],
+      "severity": "moderate",
+      "specialist": "Infectious Disease Specialist"
+    },
+    "hepatitis": {
+      "name": "Hepatitis",
+      "symptoms": ["Jaundice", "Fatigue", "Abdominal pain", "Loss of appetite", "Nausea", "Dark urine", "Clay-colored stool"],
+      "causes": ["Viral infection", "Alcohol abuse", "Toxins", "Autoimmune disease", "Medications", "Fatty liver"],
+      "treatment": ["Antiviral medications", "Interferon", "Rest", "Avoid alcohol", "Nutritional support", "Liver transplant"],
+      "prevention": ["Hepatitis vaccination", "Safe sex", "Avoid sharing needles", "Limit alcohol", "Food safety"],
+      "severity": "severe",
+      "specialist": "Gastroenterologist"
+    },
+    "pneumonia": {
+      "name": "Pneumonia",
+      "symptoms": ["Cough with phlegm", "Fever", "Shortness of breath", "Chest pain", "Fatigue", "Confusion"],
+      "causes": ["Bacteria", "Viruses", "Fungi", "Weakened immune system", "Chronic diseases", "Smoking"],
+      "treatment": ["Antibiotics", "Antiviral drugs", "Oxygen therapy", "Pain relievers", "Rest", "Fluid intake"],
+      "prevention": ["Pneumonia vaccination", "Good hygiene", "Quit smoking", "Healthy lifestyle", "Avoid sick people"],
+      "severity": "moderate",
+      "specialist": "Pulmonologist"
+    },
+    "coronary_heart_disease": {
+      "name": "Coronary Heart Disease",
+      "symptoms": ["Chest pain", "Shortness of breath", "Heart palpitations", "Fatigue", "Sweating", "Nausea"],
+      "causes": ["Atherosclerosis", "High cholesterol", "Smoking", "Diabetes", "High blood pressure", "Family history"],
+      "treatment": ["Statins", "Beta blockers", "Angioplasty", "Bypass surgery", "Lifestyle changes", "Cardiac rehabilitation"],
+      "prevention": ["Healthy diet", "Regular exercise", "No smoking", "Manage diabetes", "Control blood pressure"],
+      "severity": "severe",
+      "specialist": "Cardiologist"
+    },
+    "stroke": {
+      "name": "Stroke",
+      "symptoms": ["Sudden weakness", "Face drooping", "Speech difficulty", "Severe headache", "Vision loss", "Loss of coordination"],
+      "causes": ["Blood clot", "Bleeding in brain", "High blood pressure", "Atrial fibrillation", "Diabetes", "Smoking"],
+      "treatment": ["Clot-busting drugs", "Surgery", "Blood thinners", "Rehabilitation", "Speech therapy", "Physical therapy"],
+      "prevention": ["Control blood pressure", "Manage diabetes", "Exercise regularly", "Healthy diet", "No smoking"],
+      "severity": "emergency",
+      "specialist": "Neurologist"
+    },
+    "kidney_disease": {
+      "name": "Chronic Kidney Disease",
+      "symptoms": ["Fatigue", "Swelling", "Changes in urination", "Shortness of breath", "Nausea", "Confusion"],
+      "causes": ["Diabetes", "High blood pressure", "Polycystic kidney disease", "Glomerulonephritis", "Medications", "Infections"],
+      "treatment": ["ACE inhibitors", "Diuretics", "Dialysis", "Kidney transplant", "Diet modification", "Phosphate binders"],
+      "prevention": ["Control diabetes", "Manage blood pressure", "Healthy diet", "Regular exercise", "Avoid harmful medications"],
+      "severity": "chronic",
+      "specialist": "Nephrologist"
+    },
+    "cancer_lung": {
+      "name": "Lung Cancer",
+      "symptoms": ["Persistent cough", "Coughing blood", "Shortness of breath", "Chest pain", "Weight loss", "Fatigue"],
+      "causes": ["Smoking", "Secondhand smoke", "Radon gas", "Asbestos", "Air pollution", "Family history"],
+      "treatment": ["Surgery", "Chemotherapy", "Radiation therapy", "Targeted therapy", "Immunotherapy", "Palliative care"],
+      "prevention": ["Don't smoke", "Avoid secondhand smoke", "Test for radon", "Avoid carcinogens", "Healthy diet"],
+      "severity": "severe",
+      "specialist": "Oncologist"
+    },
+    "depression": {
+      "name": "Major Depression",
+      "symptoms": ["Persistent sadness", "Loss of interest", "Fatigue", "Sleep problems", "Appetite changes", "Suicidal thoughts"],
+      "causes": ["Brain chemistry", "Genetics", "Trauma", "Stress", "Medical conditions", "Substance abuse"],
+      "treatment": ["Antidepressants", "Psychotherapy", "Cognitive behavioral therapy", "Electroconvulsive therapy", "Support groups"],
+      "prevention": ["Stress management", "Regular exercise", "Social support", "Healthy lifestyle", "Early treatment"],
+      "severity": "moderate",
+      "specialist": "Psychiatrist"
+    },
+    "anxiety": {
+      "name": "Anxiety Disorders",
+      "symptoms": ["Excessive worry", "Restlessness", "Fatigue", "Difficulty concentrating", "Muscle tension", "Sleep problems"],
+      "causes": ["Genetics", "Brain chemistry", "Trauma", "Stress", "Medical conditions", "Substance use"],
+      "treatment": ["Anti-anxiety medications", "Psychotherapy", "Cognitive behavioral therapy", "Relaxation techniques", "Lifestyle changes"],
+      "prevention": ["Stress management", "Regular exercise", "Adequate sleep", "Limit caffeine", "Mindfulness"],
+      "severity": "moderate",
+      "specialist": "Psychiatrist"
+    },
+    "arthritis": {
+      "name": "Arthritis",
+      "symptoms": ["Joint pain", "Stiffness", "Swelling", "Reduced range of motion", "Fatigue", "Difficulty walking"],
+      "causes": ["Age", "Genetics", "Joint injury", "Obesity", "Autoimmune disease", "Infection"],
+      "treatment": ["NSAIDs", "Disease-modifying drugs", "Corticosteroids", "Physical therapy", "Surgery", "Exercise"],
+      "prevention": ["Maintain healthy weight", "Regular exercise", "Protect joints", "Healthy diet", "Early treatment"],
+      "severity": "chronic",
+      "specialist": "Rheumatologist"
+    },
+    "migraine": {
+      "name": "Migraine",
+      "symptoms": ["Severe headache", "Nausea", "Vomiting", "Light sensitivity", "Sound sensitivity", "Visual disturbances"],
+      "causes": ["Genetics", "Hormonal changes", "Stress", "Certain foods", "Sleep changes", "Weather changes"],
+      "treatment": ["Triptans", "Pain relievers", "Anti-nausea medications", "Preventive medications", "Lifestyle changes"],
+      "prevention": ["Identify triggers", "Regular sleep", "Stress management", "Healthy diet", "Regular exercise"],
+      "severity": "moderate",
+      "specialist": "Neurologist"
+    },
+    "gastritis": {
+      "name": "Gastritis",
+      "symptoms": ["Stomach pain", "Nausea", "Vomiting", "Bloating", "Loss of appetite", "Black stools"],
+      "causes": ["H. pylori infection", "NSAIDs", "Alcohol", "Stress", "Spicy foods", "Autoimmune disease"],
+      "treatment": ["Proton pump inhibitors", "Antibiotics", "Antacids", "H2 blockers", "Avoid triggers"],
+      "prevention": ["Avoid NSAIDs", "Limit alcohol", "Manage stress", "Avoid spicy foods", "H. pylori treatment"],
+      "severity": "mild",
+      "specialist": "Gastroenterologist"
+    },
+    "uti": {
+      "name": "Urinary Tract Infection",
+      "symptoms": ["Burning urination", "Frequent urination", "Cloudy urine", "Strong urine odor", "Pelvic pain", "Blood in urine"],
+      "causes": ["Bacterial infection", "Poor hygiene", "Sexual activity", "Urinary retention", "Kidney stones", "Diabetes"],
+      "treatment": ["Antibiotics", "Pain relievers", "Increased fluid intake", "Cranberry products", "Proper hygiene"],
+      "prevention": ["Drink plenty of water", "Urinate after sex", "Proper wiping", "Avoid irritants", "Cotton underwear"],
+      "severity": "mild",
+      "specialist": "Urologist"
+    },
+    "thyroid_hyper": {
+      "name": "Hyperthyroidism",
+      "symptoms": ["Weight loss", "Rapid heartbeat", "Sweating", "Nervousness", "Fatigue", "Difficulty sleeping"],
+      "causes": ["Graves' disease", "Toxic nodular goiter", "Thyroiditis", "Excessive iodine", "Medications"],
+      "treatment": ["Antithyroid medications", "Radioactive iodine", "Surgery", "Beta blockers", "Supportive care"],
+      "prevention": ["Avoid excessive iodine", "Manage stress", "Regular monitoring", "Healthy lifestyle"],
+      "severity": "moderate",
+      "specialist": "Endocrinologist"
+    }
+  },
+  "common_symptoms": {
+    "fever": {
+      "description": "Elevated body temperature above 100.4°F (38°C)",
+      "possible_diseases": ["Malaria", "Dengue", "Typhoid", "Pneumonia", "Tuberculosis", "UTI"],
+      "immediate_care": ["Rest", "Increase fluid intake", "Use fever reducers", "Monitor temperature", "Seek medical help if persistent"]
+    },
+    "headache": {
+      "description": "Pain in the head or neck region",
+      "possible_diseases": ["Migraine", "Hypertension", "Stress", "Dehydration", "Sinusitis"],
+      "immediate_care": ["Rest in dark room", "Apply cold compress", "Stay hydrated", "Avoid loud noises", "Take pain relievers"]
+    },
+    "chest_pain": {
+      "description": "Pain or discomfort in the chest area",
+      "possible_diseases": ["Coronary Heart Disease", "Heart Attack", "Pneumonia", "Anxiety", "GERD"],
+      "immediate_care": ["Seek immediate medical attention", "Call emergency services", "Sit upright", "Take prescribed medications", "Stay calm"]
+    },
+    "shortness_of_breath": {
+      "description": "Difficulty breathing or feeling breathless",
+      "possible_diseases": ["Asthma", "Pneumonia", "Heart Disease", "Anxiety", "Anemia"],
+      "immediate_care": ["Sit upright", "Use prescribed inhaler", "Loosen tight clothing", "Stay calm", "Seek medical help"]
+    },
+    "abdominal_pain": {
+      "description": "Pain in the stomach or belly area",
+      "possible_diseases": ["Gastritis", "Appendicitis", "Food poisoning", "UTI", "Kidney stones"],
+      "immediate_care": ["Rest", "Apply heat pad", "Avoid solid foods", "Stay hydrated", "Monitor symptoms"]
+    },
+    "fatigue": {
+      "description": "Extreme tiredness or lack of energy",
+      "possible_diseases": ["Anemia", "Diabetes", "Thyroid disorders", "Depression", "Chronic kidney disease"],
+      "immediate_care": ["Get adequate rest", "Eat nutritious food", "Stay hydrated", "Avoid overexertion", "Monitor other symptoms"]
+    }
+  },
+  "emergency_symptoms": [
+    "Chest pain with shortness of breath",
+    "Sudden severe headache",
+    "Difficulty breathing",
+    "Loss of consciousness",
+    "Severe bleeding",
+    "Signs of stroke (face drooping, arm weakness, speech difficulty)",
+    "High fever with stiff neck",
+    "Severe abdominal pain",
+    "Suicidal thoughts",
+    "Severe allergic reaction"
+  ],
+  "health_tips": {
+    "general": [
+      "Drink at least 8 glasses of water daily",
+      "Exercise for 30 minutes, 5 days a week",
+      "Eat 5 servings of fruits and vegetables daily",
+      "Get 7-9 hours of sleep nightly",
+      "Practice stress management techniques",
+      "Avoid smoking and limit alcohol",
+      "Get regular health check-ups",
+      "Maintain good hygiene",
+      "Take medications as prescribed",
+      "Stay up to date with vaccinations"
+    ],
+    "nutrition": [
+      "Include whole grains in your diet",
+      "Choose lean proteins",
+      "Limit processed and fast foods",
+      "Reduce salt and sugar intake",
+      "Eat foods rich in fiber",
+      "Take calcium and vitamin D supplements if needed",
+      "Limit saturated and trans fats",
+      "Practice portion control"
+    ],
+    "mental_health": [
+      "Practice mindfulness and meditation",
+      "Stay connected with friends and family",
+      "Set realistic goals",
+      "Take breaks when needed",
+      "Engage in hobbies you enjoy",
+      "Seek professional help when needed",
+      "Practice gratitude",
+      "Maintain work-life balance"
+    ]
+  }
+}

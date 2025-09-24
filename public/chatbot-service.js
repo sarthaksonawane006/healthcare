@@ -22,6 +22,7 @@ async function callGeminiAPI(prompt) {
 export async function processMessage(userMessage) {
   const prompt = `
 You are a helpful health assistant.
+don't ans any question that is not related to health
 User: ${userMessage}
   `;
   return await callGeminiAPI(prompt);
